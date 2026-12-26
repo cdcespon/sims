@@ -401,7 +401,7 @@
           </p>
         </div>
         <div class="support-list">
-          <a class="support-item" href="https://ko-fi.com/cdcespon" target="_blank" rel="noopener">
+          <a class="support-item" data-track="click/kofi" href="https://ko-fi.com/cdcespon" target="_blank" rel="noopener">
             <div class="support-left">
               <span class="support-num">01</span>
               <span class="support-name">Ko-fi</span>
@@ -409,7 +409,7 @@
             </div>
             <span class="support-arrow">↗</span>
           </a>
-          <a class="support-item" href="https://cafecito.app/cdcespon" target="_blank" rel="noopener">
+          <a class="support-item" data-track="click/cafecito" href="https://cafecito.app/cdcespon" target="_blank" rel="noopener">
             <div class="support-left">
               <span class="support-num">02</span>
               <span class="support-name">Cafecito</span>
@@ -671,12 +671,12 @@
         const ghUrl = `${REPO_BLOB}${s.folder}/${s.file}`;
         const catLabel = s.category === "mission" ? dict.catMission : dict.catStation;
         const ytLink = s.youtubeUrl
-          ? `<a class="link-subtle" href="${s.youtubeUrl}" target="_blank" rel="noopener">${dict.btnYt}</a>`
+          ? `<a class="link-subtle" data-track="click/youtube/${s.folder}" href="${s.youtubeUrl}" target="_blank" rel="noopener">${dict.btnYt}</a>`
           : `<span class="link-disabled">${dict.btnYtSoon}</span>`;
 
         return `
           <article class="card">
-            <a class="card-media" href="${liveUrl}" target="_blank" rel="noopener">
+            <a class="card-media" data-track="sim/${s.folder}" href="${liveUrl}" target="_blank" rel="noopener">
               <img src="${s.thumb}" alt="${s.title[lang]}" />
               <span class="card-index">${s.num} · ${catLabel}</span>
             </a>
@@ -685,10 +685,10 @@
               <h2 class="card-title">${s.title[lang]}</h2>
               <p class="card-desc">${s.desc[lang]}</p>
               <div class="card-actions">
-                <a class="btn-primary" href="${liveUrl}" target="_blank" rel="noopener">${dict.btnPlay} →</a>
+                <a class="btn-primary" data-track="sim/${s.folder}" href="${liveUrl}" target="_blank" rel="noopener">${dict.btnPlay} →</a>
                 <div class="secondary-links">
                   ${ytLink}
-                  <a class="link-subtle" href="${ghUrl}" target="_blank" rel="noopener">${dict.btnGh}</a>
+                  <a class="link-subtle" data-track="click/github/${s.folder}" href="${ghUrl}" target="_blank" rel="noopener">${dict.btnGh}</a>
                 </div>
               </div>
             </div>
@@ -708,7 +708,15 @@
     });
     document.getElementById("search").addEventListener("input", e => { query = e.target.value; renderCards(); });
 
+    document.addEventListener("click", e => {
+      const a = e.target.closest("[data-track]");
+      if (a && window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: a.getAttribute("data-track"), event: true });
+      }
+    });
+
     applyLang();
   </script>
+  <script data-goatcounter="https://cdcespon.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
