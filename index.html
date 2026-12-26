@@ -3,318 +3,344 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Space Simulators 3D · Serie de Simuladores Interactivos</title>
-  <meta name="description" content="Colección de simuladores espaciales 3D interactivos en un solo archivo HTML autocontenido. Abre directo en tu navegador o descárgalos para usarlos offline." />
+  <title>SIMS — Interactive 3D Space Simulators</title>
+  <meta name="description" content="Colección de simuladores espaciales 3D interactivos en un solo archivo HTML autocontenido." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #05080f;
-      --bg-card: rgba(13, 19, 31, 0.78);
-      --bg-card-hover: rgba(18, 27, 44, 0.92);
-      --ink: #f1f5f9;
-      --muted: #94a3b8;
-      --line: rgba(255, 255, 255, 0.11);
-      --amber: #ffad42;
-      --cyan: #4fd6c4;
-      --yt: #e62117;
+      --bg: #08090b;
+      --surface: #0f1115;
+      --surface-hover: #15181f;
+      --ink: #f4f4f5;
+      --ink-secondary: #a1a1aa;
+      --ink-dim: #71717a;
+      --hairline: rgba(255, 255, 255, 0.10);
+      --hairline-strong: rgba(255, 255, 255, 0.22);
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
     }
+
     * { box-sizing: border-box; }
     html, body {
       margin: 0; padding: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: "Segoe UI", Bahnschrift, system-ui, -apple-system, sans-serif;
-      min-height: 100vh;
-      overflow-x: hidden;
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
     }
-    /* Subtle starfield + cosmic glow */
-    body::before {
-      content: "";
-      position: fixed; inset: 0; z-index: -1; pointer-events: none;
-      background:
-        radial-gradient(ellipse 80% 50% at 15% 0%, rgba(79, 214, 196, 0.12), transparent 60%),
-        radial-gradient(ellipse 70% 50% at 85% 10%, rgba(255, 173, 66, 0.10), transparent 60%),
-        radial-gradient(1px 1px at 12% 24%, rgba(255,255,255,0.6), transparent),
-        radial-gradient(1px 1px at 38% 68%, rgba(255,255,255,0.5), transparent),
-        radial-gradient(1.5px 1.5px at 72% 31%, rgba(255,255,255,0.65), transparent),
-        radial-gradient(1px 1px at 88% 76%, rgba(255,255,255,0.45), transparent),
-        radial-gradient(1px 1px at 54% 15%, rgba(255,255,255,0.55), transparent);
-    }
-
     a { color: inherit; text-decoration: none; }
 
-    /* Top Nav */
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Top Bar */
     header {
       position: sticky; top: 0; z-index: 40;
-      background: rgba(5, 8, 15, 0.82);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
+      background: rgba(8, 9, 11, 0.90);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--hairline);
     }
     .nav {
-      max-width: 1280px; margin: 0 auto;
-      padding: 14px 24px;
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      height: 60px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
     }
-    .brand {
-      display: flex; align-items: center; gap: 10px;
-      font-weight: 800; letter-spacing: 0.06em; font-size: 15px;
-      text-transform: uppercase;
+    .wordmark {
+      display: flex; align-items: baseline; gap: 12px;
+      font-family: var(--mono);
+      font-size: 13px; font-weight: 600; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--ink);
     }
-    .brand-dot {
-      width: 10px; height: 10px; border-radius: 50%;
-      background: var(--amber); box-shadow: 0 0 12px var(--amber);
+    .wordmark span.sub {
+      color: var(--ink-dim); font-weight: 400; letter-spacing: 0.08em;
     }
-    .nav-right {
-      display: flex; align-items: center; gap: 10px;
+    .nav-actions {
+      display: flex; align-items: center; gap: 20px;
+      font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em;
     }
-    .nav-link {
-      display: inline-flex; align-items: center; gap: 7px;
-      padding: 7px 14px; border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,0.04);
-      font-size: 13px; font-weight: 600; color: var(--ink);
-      transition: background 0.18s, border-color 0.18s;
+    .nav-text-link {
+      color: var(--ink-secondary);
+      transition: color 0.15s;
     }
-    .nav-link:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.28); }
-    .lang-toggle {
-      display: inline-flex; background: rgba(255,255,255,0.06);
-      border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+    .nav-text-link:hover { color: var(--ink); }
+    .lang-switch {
+      display: inline-flex; align-items: center; gap: 2px;
+      border-left: 1px solid var(--hairline);
+      padding-left: 18px;
     }
     .lang-btn {
-      border: none; background: transparent; color: var(--muted);
-      padding: 5px 12px; border-radius: 999px; cursor: pointer;
-      font: inherit; font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
-      transition: all 0.18s;
+      background: transparent; border: none; cursor: pointer;
+      font-family: var(--mono); font-size: 12px; font-weight: 500;
+      color: var(--ink-dim); padding: 4px 6px;
+      transition: color 0.15s;
     }
-    .lang-btn.active { background: var(--ink); color: #05080f; }
+    .lang-btn:hover { color: var(--ink-secondary); }
+    .lang-btn.active { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; }
 
-    /* Hero */
+    /* Editorial Hero */
     .hero {
-      max-width: 1280px; margin: 0 auto;
-      padding: 54px 24px 30px;
-      text-align: center;
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--hairline);
     }
-    .hero-kicker {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 16px; border-radius: 999px;
-      background: rgba(79, 214, 196, 0.12);
-      border: 1px solid rgba(79, 214, 196, 0.35);
-      color: var(--cyan);
-      font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
-      margin-bottom: 18px;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 48px;
+      align-items: end;
+    }
+    .hero-label {
+      font-family: var(--mono);
+      font-size: 11px; font-weight: 500; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--ink-dim);
+      margin-bottom: 16px;
     }
     .hero h1 {
-      margin: 0 auto 14px;
-      max-width: 860px;
-      font-size: clamp(32px, 5vw, 56px);
-      font-weight: 800; line-height: 1.08; letter-spacing: 0.01em;
-      background: linear-gradient(90deg, #ffffff 0%, #e2e8f0 55%, #ffd28c 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin: 0 0 18px;
+      font-size: clamp(32px, 4.2vw, 52px);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.06;
+      color: var(--ink);
     }
-    .hero p {
-      margin: 0 auto 28px; max-width: 720px;
-      color: var(--muted); font-size: 17px; line-height: 1.55;
+    .hero-lead {
+      margin: 0;
+      max-width: 600px;
+      font-size: 16px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
     }
-    .features-strip {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
-      margin-bottom: 34px;
-    }
-    .feat-chip {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 8px 16px; border-radius: 999px;
-      background: rgba(255,255,255,0.04);
-      border: 1px solid var(--line);
-      font-size: 13px; color: #cbd5e1;
-    }
-    .feat-chip strong { color: #ffffff; }
 
-    /* Toolbar (filters + search) */
-    .toolbar {
-      max-width: 1280px; margin: 0 auto;
-      padding: 0 24px 24px;
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    /* Technical Spec Table (Right Column of Hero) */
+    .spec-table {
+      border-top: 1px solid var(--hairline);
+      font-family: var(--mono);
+      font-size: 12px;
     }
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn {
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,0.04);
-      color: var(--muted);
-      padding: 8px 16px; border-radius: 999px;
-      font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
-      transition: all 0.18s;
+    .spec-row {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--hairline);
     }
-    .filter-btn:hover { color: var(--ink); border-color: rgba(255,255,255,0.28); }
-    .filter-btn.active {
-      background: var(--amber); color: #120c04; border-color: var(--amber);
+    .spec-key {
+      color: var(--ink-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.10em;
+      font-size: 11px;
     }
-    .search-box {
-      padding: 9px 16px; border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(13, 19, 31, 0.85);
-      color: var(--ink); font: inherit; font-size: 14px;
-      width: 260px; max-width: 100%; outline: none;
+    .spec-val {
+      color: var(--ink);
+      text-align: right;
     }
-    .search-box:focus { border-color: var(--cyan); }
 
-    /* Cards Grid */
-    .grid {
-      max-width: 1280px; margin: 0 auto;
-      padding: 0 24px 64px;
+    /* Filter & Search Bar */
+    .controls {
+      padding: 24px 0;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 24px;
+    }
+    .tab-btn {
+      background: transparent; border: none; padding: 6px 0;
+      font-family: var(--mono); font-size: 12px; font-weight: 500;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--ink-dim); cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .tab-btn:hover { color: var(--ink-secondary); }
+    .tab-btn.active { color: var(--ink); border-bottom-color: var(--ink); }
+
+    .search-input {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--hairline-strong);
+      color: var(--ink);
+      font-family: var(--mono); font-size: 13px;
+      padding: 6px 2px;
+      width: 240px; max-width: 100%;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-input::placeholder { color: var(--ink-dim); }
+    .search-input:focus { border-bottom-color: var(--ink); }
+
+    /* Architectural Grid */
+    .catalog {
+      padding: 40px 0 72px;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
     }
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 3px;
       display: flex; flex-direction: column;
-      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+      transition: border-color 0.2s ease, background 0.2s ease;
     }
     .card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(79, 214, 196, 0.45);
-      background: var(--bg-card-hover);
+      border-color: var(--hairline-strong);
+      background: var(--surface-hover);
     }
-    .thumb-wrap {
-      position: relative; aspect-ratio: 16 / 9; overflow: hidden;
-      background: #0a0f18;
+    .card-media {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #050608;
+      border-bottom: 1px solid var(--hairline);
     }
-    .thumb-wrap img {
+    .card-media img {
       width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: transform 0.35s ease;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .card:hover .thumb-wrap img { transform: scale(1.04); }
-    .cat-badge {
-      position: absolute; top: 12px; left: 12px;
-      padding: 4px 11px; border-radius: 999px;
-      background: rgba(5, 8, 15, 0.78);
-      backdrop-filter: blur(6px);
-      font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--cyan);
+    .card:hover .card-media img { transform: scale(1.025); }
+    .card-index {
+      position: absolute; top: 12px; left: 14px;
+      font-family: var(--mono); font-size: 11px; font-weight: 500;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: rgba(244, 244, 245, 0.92);
+      background: rgba(8, 9, 11, 0.72);
+      padding: 3px 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
-    .cat-badge.mission { color: var(--amber); }
 
-    .card-body {
-      padding: 18px 20px 20px;
+    .card-content {
+      padding: 22px 24px 24px;
       display: flex; flex-direction: column; flex: 1;
     }
+    .card-meta {
+      font-family: var(--mono);
+      font-size: 11px; letter-spacing: 0.10em; text-transform: uppercase;
+      color: var(--ink-dim);
+      margin-bottom: 8px;
+    }
     .card-title {
-      margin: 0 0 6px; font-size: 20px; font-weight: 800; line-height: 1.2;
+      margin: 0 0 8px;
+      font-size: 20px; font-weight: 600; letter-spacing: -0.015em;
+      color: var(--ink);
     }
     .card-desc {
-      margin: 0 0 14px; color: var(--muted); font-size: 14px; line-height: 1.5; flex: 1;
-    }
-    .tags {
-      display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px;
-    }
-    .tag {
-      font-size: 11px; font-weight: 600; color: #cbd5e1;
-      background: rgba(255,255,255,0.06);
-      padding: 3px 9px; border-radius: 999px;
+      margin: 0 0 22px;
+      font-size: 14px; color: var(--ink-secondary); line-height: 1.55;
+      flex: 1;
     }
 
-    .actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
+    .card-actions {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline);
     }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-      padding: 10px 12px; border-radius: 10px;
-      font-size: 13px; font-weight: 700; cursor: pointer;
-      transition: all 0.18s; border: 1px solid transparent;
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--ink); color: #08090b;
+      padding: 8px 16px; border-radius: 2px;
+      font-family: var(--mono); font-size: 12px; font-weight: 600;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      transition: background 0.15s;
     }
-    .btn-play {
-      grid-column: 1 / -1;
-      background: linear-gradient(135deg, #ffad42, #f59e0b);
-      color: #140c02; font-size: 14px;
+    .btn-primary:hover { background: #d4d4d8; }
+
+    .secondary-links {
+      display: flex; align-items: center; gap: 16px;
+      font-family: var(--mono); font-size: 12px;
     }
-    .btn-play:hover { filter: brightness(1.08); }
-    .btn-yt {
-      background: rgba(230, 33, 23, 0.16);
-      border-color: rgba(230, 33, 23, 0.45);
-      color: #fecaca;
+    .link-subtle {
+      color: var(--ink-secondary);
+      transition: color 0.15s;
     }
-    .btn-yt:hover { background: rgba(230, 33, 23, 0.9); color: #ffffff; border-color: var(--yt); }
-    .btn-yt.soon {
-      background: rgba(255,255,255,0.04);
-      border-color: var(--line);
-      color: var(--muted);
+    .link-subtle:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+    .link-disabled {
+      color: var(--ink-dim);
       cursor: default;
     }
-    .btn-yt.soon:hover { background: rgba(255,255,255,0.04); color: var(--muted); border-color: var(--line); }
-    .btn-gh {
-      background: rgba(255,255,255,0.06);
-      border-color: var(--line);
-      color: #e2e8f0;
-    }
-    .btn-gh:hover { background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); }
 
-    /* Support / Monetization Banner */
-    .support-wrap {
-      max-width: 1280px; margin: 0 auto 56px; padding: 0 24px;
+    /* Support Section — Restrained Architectural List */
+    .support {
+      border-top: 1px solid var(--hairline);
+      padding: 56px 0 64px;
     }
-    .support-card {
-      background: linear-gradient(135deg, rgba(16, 24, 40, 0.88), rgba(11, 18, 30, 0.92));
-      border: 1px solid rgba(255, 173, 66, 0.28);
-      border-radius: 20px;
-      padding: 34px 32px;
-      text-align: center;
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 48px;
+      align-items: start;
     }
-    .support-kicker {
-      font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
-      color: var(--amber); margin-bottom: 8px;
+    .support h2 {
+      margin: 0 0 10px;
+      font-size: 22px; font-weight: 600; letter-spacing: -0.015em;
     }
-    .support-card h2 {
-      margin: 0 0 10px; font-size: clamp(22px, 3vw, 30px); font-weight: 800;
+    .support-lead {
+      margin: 0; font-size: 14px; color: var(--ink-secondary); line-height: 1.6;
     }
-    .support-card p {
-      margin: 0 auto 24px; max-width: 660px; color: var(--muted); font-size: 15px; line-height: 1.55;
+    .support-list {
+      border-top: 1px solid var(--hairline);
     }
-    .support-links {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+    .support-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 16px 4px;
+      border-bottom: 1px solid var(--hairline);
+      transition: background 0.15s, padding-left 0.15s;
     }
-    .s-btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      padding: 12px 22px; border-radius: 12px;
-      font-size: 14px; font-weight: 800;
-      border: 1px solid transparent; transition: transform 0.18s, filter 0.18s;
+    .support-item:hover {
+      background: rgba(255, 255, 255, 0.03);
+      padding-left: 10px;
     }
-    .s-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
-    .s-btn small { font-weight: 500; opacity: 0.88; font-size: 12px; }
-    .s-kofi { background: #13c3ff; color: #04131c; }
-    .s-cafecito { background: #4f46e5; color: #ffffff; }
-    .s-itch { background: #fa5c5c; color: #ffffff; }
+    .support-left {
+      display: flex; align-items: baseline; gap: 16px;
+    }
+    .support-num {
+      font-family: var(--mono); font-size: 11px; color: var(--ink-dim);
+    }
+    .support-name {
+      font-size: 15px; font-weight: 600; color: var(--ink);
+    }
+    .support-note {
+      font-family: var(--mono); font-size: 12px; color: var(--ink-dim);
+    }
+    .support-arrow {
+      font-family: var(--mono); font-size: 14px; color: var(--ink-secondary);
+    }
 
     footer {
-      border-top: 1px solid var(--line);
-      padding: 28px 24px 40px;
-      text-align: center;
-      color: var(--muted); font-size: 13px;
+      border-top: 1px solid var(--hairline);
+      padding: 28px 0 40px;
+      font-family: var(--mono);
+      font-size: 12px; color: var(--ink-dim);
     }
-    footer a { color: var(--cyan); }
-    footer a:hover { text-decoration: underline; }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    }
+    footer a:hover { color: var(--ink); }
 
-    @media (max-width: 640px) {
-      .grid { grid-template-columns: 1fr; }
-      .search-box { width: 100%; }
+    @media (max-width: 960px) {
+      .hero-grid, .support-grid { grid-template-columns: 1fr; gap: 32px; }
+      .catalog { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+      .wordmark span.sub { display: none; }
+      .search-input { width: 100%; }
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="nav">
-      <div class="brand">
-        <span class="brand-dot"></span>
-        <span data-i18n="brand">Serie de Simuladores 3D</span>
-      </div>
-      <div class="nav-right">
-        <a class="nav-link" href="https://github.com/cdcespon/sims" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
-          <span>GitHub</span>
-        </a>
-        <div class="lang-toggle" role="group" aria-label="Language">
+    <div class="container nav">
+      <a class="wordmark" href="#">
+        <span>CDCESPON / SIMS</span>
+        <span class="sub" data-i18n="navSub">3D SPACE ARCHIVE</span>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-text-link" href="#support" data-i18n="navSupport">Apoyar</a>
+        <a class="nav-text-link" href="https://github.com/cdcespon/sims" target="_blank" rel="noopener">GitHub</a>
+        <div class="lang-switch" role="group" aria-label="Language">
           <button class="lang-btn active" id="btn-es" type="button">ES</button>
           <button class="lang-btn" id="btn-en" type="button">EN</button>
         </div>
@@ -323,63 +349,100 @@
   </header>
 
   <section class="hero">
-    <div class="hero-kicker" data-i18n="kicker">100% HTML AUTOCONTENIDO · WEBGL 3D</div>
-    <h1 data-i18n="heroTitle">Simuladores Espaciales 3D en un solo archivo HTML</h1>
-    <p data-i18n="heroDesc">
-      Explora misiones históricas, cohetes modernos y estaciones espaciales directamente desde tu navegador, sin servidores ni instalaciones. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en cualquier momento.
-    </p>
-    <div class="features-strip">
-      <div class="feat-chip">🚀 <strong data-i18n="f1">10 simuladores interactivos</strong></div>
-      <div class="feat-chip">🖱️ <strong data-i18n="f2">Cámara 360° + Zoom con el mouse</strong></div>
-      <div class="feat-chip">📄 <strong data-i18n="f3">1 solo archivo HTML (funciona offline)</strong></div>
-    </div>
-  </section>
-
-  <section class="toolbar">
-    <div class="filters">
-      <button class="filter-btn active" data-filter="all" type="button" data-i18n="filterAll">Todos (10)</button>
-      <button class="filter-btn" data-filter="mission" type="button" data-i18n="filterMissions">Misiones y Lanzadores (8)</button>
-      <button class="filter-btn" data-filter="station" type="button" data-i18n="filterStations">Estaciones 3D (2)</button>
-    </div>
-    <input class="search-box" id="search" type="search" placeholder="Buscar simulador..." data-i18n-placeholder="searchPh" />
-  </section>
-
-  <main class="grid" id="grid"></main>
-
-  <section class="support-wrap" id="support">
-    <div class="support-card">
-      <div class="support-kicker" data-i18n="supKicker">APOYA LA SERIE · PROYECTO INDEPENDIENTE</div>
-      <h2 data-i18n="supTitle">Todos los simuladores son 100% gratis</h2>
-      <p data-i18n="supDesc">
-        Si disfrutas esta colección de simuladores espaciales en HTML autocontenido y quieres impulsar los próximos episodios, puedes invitarme un café o dejar un aporte voluntario:
-      </p>
-      <div class="support-links">
-        <a class="s-btn s-kofi" id="link-kofi" href="https://ko-fi.com/cdcespon" target="_blank" rel="noopener">
-          ☕ <span>Ko-fi</span> <small data-i18n="supKofi">(Internacional · USD)</small>
-        </a>
-        <a class="s-btn s-cafecito" id="link-cafecito" href="https://cafecito.app/cdcespon" target="_blank" rel="noopener">
-          🇦🇷 <span>Cafecito</span> <small data-i18n="supCafecito">(Argentina · ARS)</small>
-        </a>
-        <a class="s-btn s-itch" id="link-itch" href="https://cdcespon.itch.io" target="_blank" rel="noopener">
-          🎮 <span>itch.io</span> <small data-i18n="supItch">(Gratis + aportes voluntarios)</small>
-        </a>
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-label" data-i18n="kicker">ARCHIVO INTERACTIVO · WEBGL / THREE.JS</div>
+        <h1 data-i18n="heroTitle">Simuladores espaciales 3D en un solo archivo HTML.</h1>
+        <p class="hero-lead" data-i18n="heroDesc">
+          Misiones históricas, lanzadores modernos y estaciones orbitales ejecutándose directamente en el navegador, sin servidores ni dependencias externas. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en tiempo real.
+        </p>
+      </div>
+      <div class="spec-table">
+        <div class="spec-row">
+          <span class="spec-key" data-i18n="sp1k">Catálogo</span>
+          <span class="spec-val" data-i18n="sp1v">10 simuladores (8 misiones · 2 estaciones)</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key" data-i18n="sp2k">Formato</span>
+          <span class="spec-val" data-i18n="sp2v">HTML autocontenido · funciona offline</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key" data-i18n="sp3k">Cámara</span>
+          <span class="spec-val" data-i18n="sp3v">Órbita 360° + zoom + vistas a bordo</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key" data-i18n="sp4k">Acceso</span>
+          <span class="spec-val" data-i18n="sp4v">Gratuito · código en GitHub</span>
+        </div>
       </div>
     </div>
   </section>
 
+  <div class="container">
+    <section class="controls">
+      <div class="tabs">
+        <button class="tab-btn active" data-filter="all" type="button" data-i18n="filterAll">Todos (10)</button>
+        <button class="tab-btn" data-filter="mission" type="button" data-i18n="filterMissions">Misiones (8)</button>
+        <button class="tab-btn" data-filter="station" type="button" data-i18n="filterStations">Estaciones (2)</button>
+      </div>
+      <input class="search-input" id="search" type="search" placeholder="Filtrar..." data-i18n-placeholder="searchPh" />
+    </section>
+
+    <main class="catalog" id="grid"></main>
+
+    <section class="support" id="support">
+      <div class="support-grid">
+        <div>
+          <div class="hero-label" data-i18n="supKicker">PROYECTO INDEPENDIENTE</div>
+          <h2 data-i18n="supTitle">Apoya la serie de simuladores</h2>
+          <p class="support-lead" data-i18n="supDesc">
+            Todos los simuladores son gratuitos y abiertos. Si te sirven para aprender, enseñar o disfrutar la exploración espacial, puedes hacer un aporte voluntario.
+          </p>
+        </div>
+        <div class="support-list">
+          <a class="support-item" href="https://ko-fi.com/cdcespon" target="_blank" rel="noopener">
+            <div class="support-left">
+              <span class="support-num">01</span>
+              <span class="support-name">Ko-fi</span>
+              <span class="support-note" data-i18n="supKofi">Internacional · USD</span>
+            </div>
+            <span class="support-arrow">↗</span>
+          </a>
+          <a class="support-item" href="https://cafecito.app/cdcespon" target="_blank" rel="noopener">
+            <div class="support-left">
+              <span class="support-num">02</span>
+              <span class="support-name">Cafecito</span>
+              <span class="support-note" data-i18n="supCafecito">Argentina · ARS</span>
+            </div>
+            <span class="support-arrow">↗</span>
+          </a>
+          <a class="support-item" href="https://cdcespon.itch.io" target="_blank" rel="noopener">
+            <div class="support-left">
+              <span class="support-num">03</span>
+              <span class="support-name">itch.io</span>
+              <span class="support-note" data-i18n="supItch">Descarga gratis + aportes voluntarios</span>
+            </div>
+            <span class="support-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
   <footer>
-    <span data-i18n="footerNote">Simuladores personales interactivos construidos en HTML5 + Three.js · No afiliados a ninguna agencia espacial.</span>
-    <br />
-    <a href="https://github.com/cdcespon/sims" target="_blank" rel="noopener">github.com/cdcespon/sims</a>
+    <div class="container footer-inner">
+      <span data-i18n="footerNote">Simuladores personales con fines educativos · No afiliados a ninguna agencia espacial.</span>
+      <a href="https://github.com/cdcespon/sims" target="_blank" rel="noopener">github.com/cdcespon/sims</a>
+    </div>
   </footer>
 
   <script>
     const REPO_BLOB = "https://github.com/cdcespon/sims/blob/main/";
 
-    // 👉 Para activar el botón "Ver en YouTube" en cada tarjeta, pega la URL del video en youtubeUrl
+    // 👉 Pega la URL de cada video en youtubeUrl cuando lo publiques en YouTube
     const SIMULATORS = [
       {
-        id: "starship",
+        num: "01",
         category: "mission",
         folder: "Starship",
         file: "Starship_Sim.html",
@@ -387,13 +450,13 @@
         youtubeUrl: "",
         title: { es: "Starship · Vuelo Integrado", en: "Starship · Integrated Flight" },
         desc: {
-          es: "16 fases de misión: 33 motores Raptor, separación en caliente, captura del propulsor en Torre A, despliegue de 26 satélites, plasma hipersónico y captura en Torre B.",
-          en: "16 mission phases: 33 Raptor engines, hot-staging, Super Heavy Tower A catch, 26-satellite deployment, hypersonic plasma reentry, and Tower B catch."
+          es: "16 fases completas: 33 motores Raptor, separación en caliente, captura del propulsor en Torre A, despliegue de 26 satélites, plasma hipersónico y captura en Torre B.",
+          en: "16 full mission phases: 33 Raptor engines, hot-staging, Super Heavy Tower A catch, 26-satellite deployment, hypersonic plasma reentry, and Tower B catch."
         },
-        tags: ["33 Motores", "38 Cámaras", "Mechazilla"]
+        specs: { es: "33 MOTORES · 38 CÁMARAS · MECHAZILLA", en: "33 ENGINES · 38 CAMERAS · MECHAZILLA" }
       },
       {
-        id: "apolo11",
+        num: "02",
         category: "mission",
         folder: "Apolo_11",
         file: "Apolo_11_Sim.html",
@@ -401,13 +464,13 @@
         youtubeUrl: "",
         title: { es: "Apolo 11 · Misión Lunar", en: "Apollo 11 · Lunar Mission" },
         desc: {
-          es: "Revive el vuelo histórico del Saturn V hacia la Luna: lanzamiento, inyección translunar, alunizaje del módulo Eagle y regreso a la Tierra.",
-          en: "Relive the historic Saturn V flight to the Moon: launch, translunar injection, Eagle lunar landing, and Earth return."
+          es: "El vuelo histórico del Saturn V hacia la Luna: lanzamiento, inyección translunar, alunizaje del módulo Eagle y regreso a la Tierra.",
+          en: "The historic Saturn V flight to the Moon: launch, translunar injection, Eagle lunar landing, and Earth return."
         },
-        tags: ["Saturn V", "Alunizaje", "Misión Histórica"]
+        specs: { es: "SATURN V · ALUNIZAJE · 1969", en: "SATURN V · LUNAR LANDING · 1969" }
       },
       {
-        id: "arsat1",
+        num: "03",
         category: "mission",
         folder: "ARSAT-1",
         file: "ARSAT-1_Simulador.html",
@@ -418,10 +481,10 @@
           es: "Simulador interactivo del primer satélite geoestacionario argentino de telecomunicaciones: lanzamiento, transferencia y puesta en órbita.",
           en: "Interactive simulator of Argentina's first geostationary communications satellite: launch, transfer orbit, and station deployment."
         },
-        tags: ["Ariane 5", "Órbita GEO", "Argentina"]
+        specs: { es: "ARIANE 5 · ÓRBITA GEO · ARGENTINA", en: "ARIANE 5 · GEO ORBIT · ARGENTINA" }
       },
       {
-        id: "falcon9",
+        num: "04",
         category: "mission",
         folder: "Falcon9_Dragon",
         file: "Falcon9_Dragon_Sim.html",
@@ -429,13 +492,13 @@
         youtubeUrl: "",
         title: { es: "Falcon 9 y Crew Dragon", en: "Falcon 9 & Crew Dragon" },
         desc: {
-          es: "Lanzamiento orbital con separación de etapa, aterrizaje autónomo del propulsor Falcon 9 y misión de la cápsula Dragon.",
+          es: "Lanzamiento orbital con separación de etapa, aterrizaje autónomo del propulsor Falcon 9 y misión orbital de la cápsula Crew Dragon.",
           en: "Orbital launch with stage separation, autonomous Falcon 9 booster landing, and Crew Dragon orbital mission."
         },
-        tags: ["Falcon 9", "Crew Dragon", "Aterrizaje"]
+        specs: { es: "FALCON 9 · CREW DRAGON · ATERRIZAJE", en: "FALCON 9 · CREW DRAGON · LANDING" }
       },
       {
-        id: "falcon_heavy",
+        num: "05",
         category: "mission",
         folder: "Falcon_Heavy",
         file: "Falcon_Heavy_Sim.html",
@@ -446,10 +509,10 @@
           es: "27 motores Merlin en triple núcleo, separación sincronizada de los propulsores laterales y aterrizaje simultáneo.",
           en: "27 Merlin engines across three cores, synchronized side-booster separation, and dual booster landings."
         },
-        tags: ["27 Motores", "Triple Núcleo", "Doble Aterrizaje"]
+        specs: { es: "27 MOTORES · TRIPLE NÚCLEO · DOBLE ATERRIZAJE", en: "27 ENGINES · TRIPLE CORE · DUAL LANDING" }
       },
       {
-        id: "new_glenn",
+        num: "06",
         category: "mission",
         folder: "New_Glenn",
         file: "New_Glenn_Sim.html",
@@ -460,10 +523,10 @@
           es: "Simulador 3D del lanzador pesado reutilizable New Glenn con motores BE-4, separación de etapa y descenso del propulsor.",
           en: "3D simulator of the reusable New Glenn heavy-lift rocket with BE-4 engines, staging, and booster descent."
         },
-        tags: ["BE-4", "Reutilizable", "Órbita"]
+        specs: { es: "7 MOTORES BE-4 · REUTILIZABLE · ESCAPADE", en: "7 BE-4 ENGINES · REUSABLE · ESCAPADE" }
       },
       {
-        id: "sls_artemis2",
+        num: "07",
         category: "mission",
         folder: "SLS_Artemis_II",
         file: "SLS_Artemis_II.html",
@@ -474,10 +537,10 @@
           es: "Misión tripulada lunar a bordo del Space Launch System y la nave Orion con trayectoria de retorno libre alrededor de la Luna.",
           en: "Crewed lunar flyby aboard the Space Launch System and Orion spacecraft on a free-return trajectory around the Moon."
         },
-        tags: ["SLS", "Orion", "Programa Artemis"]
+        specs: { es: "SLS · ORION · RETORNO LIBRE LUNAR", en: "SLS · ORION · LUNAR FREE-RETURN" }
       },
       {
-        id: "sts31_hubble",
+        num: "08",
         category: "mission",
         folder: "STS-31_Discovery_Hubble",
         file: "STS-31_Discovery_Hubble.html",
@@ -488,10 +551,10 @@
           es: "Lanzamiento del transbordador espacial Discovery y despliegue orbital del Telescopio Espacial Hubble.",
           en: "Space Shuttle Discovery launch and orbital deployment of the Hubble Space Telescope."
         },
-        tags: ["Transbordador", "Hubble", "Misión STS-31"]
+        specs: { es: "DISCOVERY · TELESCOPIO HUBBLE · 1990", en: "DISCOVERY · HUBBLE TELESCOPE · 1990" }
       },
       {
-        id: "iss",
+        num: "09",
         category: "station",
         folder: "ISS_Recorrido",
         file: "ISS_Recorrido.html",
@@ -502,10 +565,10 @@
           es: "Recorrido virtual 3D por el exterior y los módulos interiores de la Estación Espacial Internacional orbitando la Tierra.",
           en: "Interactive 3D virtual tour of the exterior and interior modules of the International Space Station orbiting Earth."
         },
-        tags: ["Recorrido 3D", "Interiores", "Órbita Baja"]
+        specs: { es: "RECORRIDO 3D · INTERIORES · ÓRBITA BAJA", en: "3D WALKTHROUGH · INTERIORS · LEO" }
       },
       {
-        id: "tiangong",
+        num: "10",
         category: "station",
         folder: "Tiangong_Recorrido",
         file: "Tiangong_Recorrido.html",
@@ -516,68 +579,68 @@
           es: "Explora en primera persona los módulos Tianhe, Wentian y Mengtian y el exterior de la estación espacial china en órbita.",
           en: "Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior of the Chinese space station in orbit."
         },
-        tags: ["Recorrido 3D", "Tianhe", "Estación Espacial"]
+        specs: { es: "RECORRIDO 3D · TIANHE · WENTIAN · MENGTIAN", en: "3D WALKTHROUGH · TIANHE · WENTIAN · MENGTIAN" }
       }
     ];
 
     const I18N = {
       es: {
-        brand: "Serie de Simuladores 3D",
-        kicker: "100% HTML AUTOCONTENIDO · WEBGL 3D",
-        heroTitle: "Simuladores Espaciales 3D en un solo archivo HTML",
-        heroDesc: "Explora misiones históricas, cohetes modernos y estaciones espaciales directamente desde tu navegador, sin servidores ni instalaciones. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en cualquier momento.",
-        f1: "10 simuladores interactivos",
-        f2: "Cámara 360° + Zoom con el mouse",
-        f3: "1 solo archivo HTML (funciona offline)",
+        navSub: "ARCHIVO 3D",
+        navSupport: "Apoyar",
+        kicker: "ARCHIVO INTERACTIVO · WEBGL / THREE.JS",
+        heroTitle: "Simuladores espaciales 3D en un solo archivo HTML.",
+        heroDesc: "Misiones históricas, lanzadores modernos y estaciones orbitales ejecutándose directamente en el navegador, sin servidores ni dependencias externas. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en tiempo real.",
+        sp1k: "Catálogo", sp1v: "10 simuladores (8 misiones · 2 estaciones)",
+        sp2k: "Formato", sp2v: "HTML autocontenido · funciona offline",
+        sp3k: "Cámara", sp3v: "Órbita 360° + zoom + vistas a bordo",
+        sp4k: "Acceso", sp4v: "Gratuito · código en GitHub",
         filterAll: "Todos (10)",
-        filterMissions: "Misiones y Lanzadores (8)",
-        filterStations: "Estaciones 3D (2)",
-        searchPh: "Buscar simulador...",
-        catMission: "Misión 3D",
-        catStation: "Recorrido 3D",
-        btnPlay: "Abrir Simulador en Vivo",
-        btnYt: "Ver en YouTube",
-        btnYtSoon: "YouTube · Próximamente",
-        btnGh: "HTML en GitHub",
-        supKicker: "APOYA LA SERIE · PROYECTO INDEPENDIENTE",
-        supTitle: "Todos los simuladores son 100% gratis",
-        supDesc: "Si disfrutas esta colección de simuladores espaciales en HTML autocontenido y quieres impulsar los próximos episodios, puedes invitarme un café o dejar un aporte voluntario:",
-        supKofi: "(Internacional · USD)",
-        supCafecito: "(Argentina · ARS)",
-        supItch: "(Gratis + aportes voluntarios)",
-        footerNote: "Simuladores personales interactivos construidos en HTML5 + Three.js · No afiliados a ninguna agencia espacial."
+        filterMissions: "Misiones (8)",
+        filterStations: "Estaciones (2)",
+        searchPh: "Filtrar simulador...",
+        catMission: "MISIÓN",
+        catStation: "ESTACIÓN",
+        btnPlay: "Abrir simulador",
+        btnYt: "YouTube ↗",
+        btnYtSoon: "YouTube (próx.)",
+        btnGh: "HTML ↗",
+        supKicker: "PROYECTO INDEPENDIENTE",
+        supTitle: "Apoya la serie de simuladores",
+        supDesc: "Todos los simuladores son gratuitos y abiertos. Si te sirven para aprender, enseñar o disfrutar la exploración espacial, puedes hacer un aporte voluntario.",
+        supKofi: "Internacional · USD",
+        supCafecito: "Argentina · ARS",
+        supItch: "Descarga gratis + aportes voluntarios",
+        footerNote: "Simuladores personales con fines educativos · No afiliados a ninguna agencia espacial."
       },
       en: {
-        brand: "3D Simulators Series",
-        kicker: "100% SELF-CONTAINED HTML · WEBGL 3D",
-        heroTitle: "Interactive 3D Space Simulators in a Single HTML File",
-        heroDesc: "Explore historic missions, modern rockets, and orbital space stations right in your browser — no servers, no installs. Drag with your mouse to orbit 360° and scroll to zoom at any time.",
-        f1: "10 interactive simulators",
-        f2: "360° Mouse Orbit + Zoom",
-        f3: "Single HTML file (works offline)",
+        navSub: "3D SPACE ARCHIVE",
+        navSupport: "Support",
+        kicker: "INTERACTIVE ARCHIVE · WEBGL / THREE.JS",
+        heroTitle: "3D space simulators in a single HTML file.",
+        heroDesc: "Historic missions, modern launch vehicles, and orbital stations running directly in your browser — no servers, no external dependencies. Drag with your mouse to orbit 360° and scroll to zoom in real time.",
+        sp1k: "Catalog", sp1v: "10 simulators (8 missions · 2 stations)",
+        sp2k: "Format", sp2v: "Self-contained HTML · works offline",
+        sp3k: "Camera", sp3v: "360° orbit + zoom + onboard views",
+        sp4k: "Access", sp4v: "Free · source on GitHub",
         filterAll: "All (10)",
-        filterMissions: "Missions & Rockets (8)",
-        filterStations: "3D Space Stations (2)",
-        searchPh: "Search simulator...",
-        catMission: "3D Mission",
-        catStation: "3D Tour",
-        btnPlay: "Launch Live Simulator",
-        btnYt: "Watch on YouTube",
-        btnYtSoon: "YouTube · Coming Soon",
-        btnGh: "HTML on GitHub",
-        supKicker: "SUPPORT THE SERIES · INDEPENDENT PROJECT",
-        supTitle: "Every simulator is 100% free",
-        supDesc: "If you enjoy this collection of self-contained 3D space simulators and want to support upcoming episodes, you can buy me a coffee or leave a voluntary tip:",
-        supKofi: "(International · USD)",
-        supCafecito: "(Argentina · ARS)",
-        supItch: "(Free + pay what you want)",
-        footerNote: "Personal interactive simulators built with HTML5 + Three.js · Not affiliated with any space agency."
+        filterMissions: "Missions (8)",
+        filterStations: "Stations (2)",
+        searchPh: "Filter simulator...",
+        catMission: "MISSION",
+        catStation: "STATION",
+        btnPlay: "Launch",
+        btnYt: "YouTube ↗",
+        btnYtSoon: "YouTube (soon)",
+        btnGh: "HTML ↗",
+        supKicker: "INDEPENDENT PROJECT",
+        supTitle: "Support the simulator series",
+        supDesc: "Every simulator is free and open. If you enjoy them for learning, teaching, or exploring spaceflight, you can leave a voluntary contribution.",
+        supKofi: "International · USD",
+        supCafecito: "Argentina · ARS",
+        supItch: "Free download + pay what you want",
+        footerNote: "Personal educational simulators · Not affiliated with any space agency."
       }
     };
-
-    const PLAY_ICON = `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`;
-    const YT_ICON = `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"/></svg>`;
-    const CODE_ICON = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`;
 
     let lang = localStorage.getItem("sims_lang") || ((navigator.language || "es").startsWith("en") ? "en" : "es");
     let currentFilter = "all";
@@ -606,7 +669,7 @@
       const filtered = SIMULATORS.filter(s => {
         if (currentFilter !== "all" && s.category !== currentFilter) return false;
         if (!q) return true;
-        const hay = `${s.title.es} ${s.title.en} ${s.desc.es} ${s.desc.en} ${s.tags.join(" ")}`.toLowerCase();
+        const hay = `${s.title.es} ${s.title.en} ${s.desc.es} ${s.desc.en} ${s.specs.es} ${s.specs.en}`.toLowerCase();
         return hay.includes(q);
       });
 
@@ -614,24 +677,26 @@
         const liveUrl = `${s.folder}/${s.file}`;
         const ghUrl = `${REPO_BLOB}${s.folder}/${s.file}`;
         const catLabel = s.category === "mission" ? dict.catMission : dict.catStation;
-        const ytBtn = s.youtubeUrl
-          ? `<a class="btn btn-yt" href="${s.youtubeUrl}" target="_blank" rel="noopener">${YT_ICON}<span>${dict.btnYt}</span></a>`
-          : `<span class="btn btn-yt soon" title="${dict.btnYtSoon}">${YT_ICON}<span>${dict.btnYtSoon}</span></span>`;
+        const ytLink = s.youtubeUrl
+          ? `<a class="link-subtle" href="${s.youtubeUrl}" target="_blank" rel="noopener">${dict.btnYt}</a>`
+          : `<span class="link-disabled">${dict.btnYtSoon}</span>`;
 
         return `
           <article class="card">
-            <a class="thumb-wrap" href="${liveUrl}" target="_blank" rel="noopener">
+            <a class="card-media" href="${liveUrl}" target="_blank" rel="noopener">
               <img src="${s.thumb}" alt="${s.title[lang]}" />
-              <span class="cat-badge ${s.category}">${catLabel}</span>
+              <span class="card-index">${s.num} · ${catLabel}</span>
             </a>
-            <div class="card-body">
+            <div class="card-content">
+              <div class="card-meta">${s.specs[lang]}</div>
               <h2 class="card-title">${s.title[lang]}</h2>
               <p class="card-desc">${s.desc[lang]}</p>
-              <div class="tags">${s.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
-              <div class="actions">
-                <a class="btn btn-play" href="${liveUrl}" target="_blank" rel="noopener">${PLAY_ICON}<span>${dict.btnPlay}</span></a>
-                ${ytBtn}
-                <a class="btn btn-gh" href="${ghUrl}" target="_blank" rel="noopener">${CODE_ICON}<span>${dict.btnGh}</span></a>
+              <div class="card-actions">
+                <a class="btn-primary" href="${liveUrl}" target="_blank" rel="noopener">${dict.btnPlay} →</a>
+                <div class="secondary-links">
+                  ${ytLink}
+                  <a class="link-subtle" href="${ghUrl}" target="_blank" rel="noopener">${dict.btnGh}</a>
+                </div>
               </div>
             </div>
           </article>
@@ -641,10 +706,10 @@
 
     document.getElementById("btn-es").addEventListener("click", () => { lang = "es"; localStorage.setItem("sims_lang", lang); applyLang(); });
     document.getElementById("btn-en").addEventListener("click", () => { lang = "en"; localStorage.setItem("sims_lang", lang); applyLang(); });
-    document.querySelectorAll(".filter-btn").forEach(btn => {
+    document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         currentFilter = btn.dataset.filter;
-        document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b === btn));
         renderCards();
       });
     });
