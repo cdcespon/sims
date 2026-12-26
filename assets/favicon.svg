@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#08090b"/>
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+  <!-- Tilted orbital ellipse -->
+  <ellipse cx="32" cy="34" rx="22" ry="9" transform="rotate(-24 32 34)" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-opacity="0.7"/>
+  <!-- Minimal geometric delta/rocket silhouette -->
+  <path d="M32 13 L38 35 L32 31.5 L26 35 Z" fill="#f4f4f5"/>
+  <!-- Subtle engine/orbit point -->
+  <circle cx="49" cy="26.5" r="2.6" fill="#f4f4f5"/>
+</svg>
