@@ -1,6 +1,9 @@
-# X (Twitter) Post — Starship: Simulador 3D en 1 solo archivo HTML
+# X (Twitter) — Starship: Simulador 3D en 1 solo archivo HTML
 
-## Tuit principal (< 280 caracteres, adjuntar `Starship_Sim_X.mp4`)
+## Video a adjuntar
+`c:\Development\Antigravity\Simuladores\Starship\x\Starship_Sim_X.mp4`
+
+## Tuit principal (< 280 caracteres)
 Hice un simulador 3D completo de Starship en UN SOLO archivo HTML 🚀
 
 • 33 motores, separación en caliente, plasma y capturas en torre
@@ -12,8 +15,11 @@ Hice un simulador 3D completo de Starship en UN SOLO archivo HTML 🚀
 ---
 
 ## Respuesta inmediata (publicar justo debajo del tuit para no perder alcance)
-🚀 Descarga / prueba el simulador aquí: `[PEGAR ENLACE A GITHUB / DRIVE]`
+🚀 Prueba el simulador de Starship en vivo (1 clic):
+https://cdcespon.github.io/sims/Starship/Starship_Sim.html
 
-Es un único archivo `.html` autocontenido (funciona incluso sin internet). Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en vivo.
+🌐 Galería con los 10 simuladores 3D de la serie (Apolo 11, ARSAT-1, Falcon Heavy, New Glenn, ISS y más):
+https://cdcespon.github.io/sims/
 
-¿Qué otro simulador quieres ver en la serie? 👇
+🎬 Video completo en YouTube:
+https://youtu.be/XLA7dtem6CM

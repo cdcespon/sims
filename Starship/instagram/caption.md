@@ -1,9 +1,12 @@
-# Instagram Reels / YouTube Shorts / TikTok — Starship 3D
+# Instagram Reels / YouTube Shorts / Facebook Reels — Starship 3D
 
-## Caption (Instagram Reels & TikTok)
+## Video vertical 9:16 a subir
+`c:\Development\Antigravity\Simuladores\Starship\instagram\Starship_Sim_Reels_Shorts.mp4`
+
+## Caption (Instagram Reels)
 ¿Un simulador 3D completo de Starship en UN SOLO archivo HTML? 🚀
 
-Arranca nuestra **Serie de Simuladores Interactivos**: cero instalaciones, corre directo en tu navegador (incluso sin internet).
+Arranca nuestra Serie de Simuladores Espaciales 3D: cero instalaciones, corre directo en tu navegador (incluso sin internet).
 
 ✨ Incluye:
 • 33 motores Raptor y despegue completo
@@ -11,21 +14,18 @@ Arranca nuestra **Serie de Simuladores Interactivos**: cero instalaciones, corre
 • 38 cámaras en vivo y telemetría
 • Captura del propulsor, plasma volumétrico y aterrizaje final
 
-👇 **Tienes el enlace del simulador en el primer comentario (y en el link de la bio).**
+🌐 Galería con los 10 simuladores gratis: cdcespon.github.io/sims
+👇 Te dejo los enlaces en el primer comentario (y en el link de la bio).
 
-💾 Guarda este video para probarlo después y comenta qué simulador quieres ver en el próximo episodio.
+💾 Guarda este video para probarlo después y comenta qué simulador quieres ver en el próximo episodio (Apolo 11, ARSAT-1, Falcon Heavy, ISS, Tiangong y más).
 
 #Starship #Simulador3D #SpaceX #ThreeJS #Programacion #HTML #Tecnologia #Espacio #ReelsTech
 
 ---
 
-## YouTube Shorts (Título + Descripción)
-**Título:** Simulador 3D de Starship en 1 SOLO archivo HTML 🚀 #Shorts
-**Descripción:** Controla un vuelo completo de Starship directo en tu navegador (38 cámaras, control 360° con el mouse, plasma y capturas en torre). Enlace del simulador en el primer comentario fijado.
-
----
-
 ## Primer comentario fijado
-🚀 **Descarga / prueba el simulador aquí:** `[PEGAR ENLACE A GITHUB / DRIVE]`
+🚀 Prueba el simulador de Starship aquí: https://cdcespon.github.io/sims/Starship/Starship_Sim.html
+🌐 Galería con los 10 simuladores de la serie: https://cdcespon.github.io/sims/
+🎬 Video completo en YouTube: https://youtu.be/XLA7dtem6CM
 
-Es un único archivo `.html` autocontenido: doble clic y se abre directo en Chrome, Edge o Firefox. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom. 👇
+Cada uno es un único archivo HTML autocontenido (funciona incluso sin internet). 👇

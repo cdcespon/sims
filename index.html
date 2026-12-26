@@ -361,7 +361,7 @@
       <div class="spec-table">
         <div class="spec-row">
           <span class="spec-key" data-i18n="sp1k">Catálogo</span>
-          <span class="spec-val" data-i18n="sp1v">10 simuladores (8 misiones · 2 estaciones)</span>
+          <span class="spec-val" data-i18n="sp1v">12 simuladores (9 misiones · 2 estaciones · 1 aviación)</span>
         </div>
         <div class="spec-row">
           <span class="spec-key" data-i18n="sp2k">Formato</span>
@@ -382,9 +382,10 @@
   <div class="container">
     <section class="controls">
       <div class="tabs">
-        <button class="tab-btn active" data-filter="all" type="button" data-i18n="filterAll">Todos (10)</button>
-        <button class="tab-btn" data-filter="mission" type="button" data-i18n="filterMissions">Misiones (8)</button>
+        <button class="tab-btn active" data-filter="all" type="button" data-i18n="filterAll">Todos (12)</button>
+        <button class="tab-btn" data-filter="mission" type="button" data-i18n="filterMissions">Misiones (9)</button>
         <button class="tab-btn" data-filter="station" type="button" data-i18n="filterStations">Estaciones (2)</button>
+        <button class="tab-btn" data-filter="aviation" type="button" data-i18n="filterAviation">Aviación (1)</button>
       </div>
       <input class="search-input" id="search" type="search" placeholder="Filtrar..." data-i18n-placeholder="searchPh" />
     </section>
@@ -573,6 +574,34 @@
           en: "Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior of the Chinese space station in orbit."
         },
         specs: { es: "RECORRIDO 3D · TIANHE · WENTIAN · MENGTIAN", en: "3D WALKTHROUGH · TIANHE · WENTIAN · MENGTIAN" }
+      },
+      {
+        num: "11",
+        category: "mission",
+        folder: "Sputnik_1",
+        file: "Sputnik_1_Simulador.html",
+        thumb: "assets/thumbs/sputnik1.jpg",
+        youtubeUrl: "",
+        title: { es: "Sputnik 1 · Primer Satélite Artificial", en: "Sputnik 1 · First Artificial Satellite" },
+        desc: {
+          es: "Del taller a la órbita: reconstrucción 3D de la integración del R-7, el lanzamiento en Baikonur y los 92 días históricos del primer satélite artificial.",
+          en: "From the assembly hall to orbit: 3D reconstruction of R-7 integration, Baikonur launch, and the historic 92 days of the first artificial satellite."
+        },
+        specs: { es: "COHETE R-7 · 1957 · 92 DÍAS EN ÓRBITA", en: "R-7 ROCKET · 1957 · 92 DAYS IN ORBIT" }
+      },
+      {
+        num: "12",
+        category: "aviation",
+        folder: "Rasante",
+        file: "Rasante.html",
+        thumb: "assets/thumbs/rasante.jpg",
+        youtubeUrl: "",
+        title: { es: "Rasante · Malvinas 1982", en: "Rasante · Malvinas 1982" },
+        desc: {
+          es: "Simulador aeronáutico 3D en homenaje a los pilotos de la Fuerza Aérea Argentina y la Aviación Naval en 1982: vuelo rasante sobre el Atlántico Sur y misiones históricas.",
+          en: "3D aviation simulator honoring Argentine Air Force and Naval Aviation pilots of 1982: sea-skimming flights over the South Atlantic and historic missions."
+        },
+        specs: { es: "AVIACIÓN HISTÓRICA · 1982 · ATLÁNTICO SUR", en: "HISTORIC AVIATION · 1982 · SOUTH ATLANTIC" }
       }
     ];
 
@@ -583,16 +612,18 @@
         kicker: "ARCHIVO INTERACTIVO · WEBGL / THREE.JS",
         heroTitle: "Simuladores espaciales 3D en un solo archivo HTML.",
         heroDesc: "Misiones históricas, lanzadores modernos y estaciones orbitales ejecutándose directamente en el navegador, sin servidores ni dependencias externas. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en tiempo real.",
-        sp1k: "Catálogo", sp1v: "10 simuladores (8 misiones · 2 estaciones)",
+        sp1k: "Catálogo", sp1v: "12 simuladores (9 misiones · 2 estaciones · 1 aviación)",
         sp2k: "Formato", sp2v: "HTML autocontenido · funciona offline",
         sp3k: "Cámara", sp3v: "Órbita 360° + zoom + vistas a bordo",
         sp4k: "Acceso", sp4v: "Gratuito · código en GitHub",
-        filterAll: "Todos (10)",
-        filterMissions: "Misiones (8)",
+        filterAll: "Todos (12)",
+        filterMissions: "Misiones (9)",
         filterStations: "Estaciones (2)",
+        filterAviation: "Aviación (1)",
         searchPh: "Filtrar simulador...",
         catMission: "MISIÓN",
         catStation: "ESTACIÓN",
+        catAviation: "AVIACIÓN",
         btnPlay: "Abrir simulador",
         btnYt: "YouTube ↗",
         btnYtSoon: "YouTube (próx.)",
@@ -611,16 +642,18 @@
         kicker: "INTERACTIVE ARCHIVE · WEBGL / THREE.JS",
         heroTitle: "3D space simulators in a single HTML file.",
         heroDesc: "Historic missions, modern launch vehicles, and orbital stations running directly in your browser — no servers, no external dependencies. Drag with your mouse to orbit 360° and scroll to zoom in real time.",
-        sp1k: "Catalog", sp1v: "10 simulators (8 missions · 2 stations)",
+        sp1k: "Catalog", sp1v: "12 simulators (9 missions · 2 stations · 1 aviation)",
         sp2k: "Format", sp2v: "Self-contained HTML · works offline",
         sp3k: "Camera", sp3v: "360° orbit + zoom + onboard views",
         sp4k: "Access", sp4v: "Free · source on GitHub",
-        filterAll: "All (10)",
-        filterMissions: "Missions (8)",
+        filterAll: "All (12)",
+        filterMissions: "Missions (9)",
         filterStations: "Stations (2)",
+        filterAviation: "Aviation (1)",
         searchPh: "Filter simulator...",
         catMission: "MISSION",
         catStation: "STATION",
+        catAviation: "AVIATION",
         btnPlay: "Launch",
         btnYt: "YouTube ↗",
         btnYtSoon: "YouTube (soon)",
@@ -669,7 +702,7 @@
       grid.innerHTML = filtered.map(s => {
         const liveUrl = `${s.folder}/${s.file}`;
         const ghUrl = `${REPO_BLOB}${s.folder}/${s.file}`;
-        const catLabel = s.category === "mission" ? dict.catMission : dict.catStation;
+        const catLabel = s.category === "mission" ? dict.catMission : s.category === "station" ? dict.catStation : dict.catAviation;
         const ytLink = s.youtubeUrl
           ? `<a class="link-subtle" data-track="click/youtube/${s.folder}" href="${s.youtubeUrl}" target="_blank" rel="noopener">${dict.btnYt}</a>`
           : `<span class="link-disabled">${dict.btnYtSoon}</span>`;

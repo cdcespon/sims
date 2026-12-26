@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 Misiones y Lanzadores (8)
+## 🚀 Misiones y Lanzadores (9)
 
 <table>
 <tr>
@@ -120,6 +120,22 @@ Lanzamiento del transbordador espacial Discovery y despliegue orbital del Telesc
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Sputnik 1 · Primer Satélite Artificial
+<a href="https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html">
+  <img src="assets/thumbs/sputnik1.jpg" alt="Sputnik 1 Simulador 3D" width="100%" />
+</a>
+
+Del taller a la órbita: reconstrucción 3D de la integración del cohete R-7, el lanzamiento en Baikonur y los 92 días históricos del primer satélite artificial.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html) · [📄 **HTML en GitHub**](Sputnik_1/Sputnik_1_Simulador.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ---
@@ -151,6 +167,29 @@ Explora en primera persona los módulos Tianhe, Wentian y Mengtian y el exterior
 
 [▶ **Probar en vivo**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML en GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · 🎬 *Video en YouTube próximamente*
 
+</td>
+</tr>
+</table>
+
+---
+
+## ✈️ Aviación Histórica (1)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Rasante · Malvinas 1982
+<a href="https://cdcespon.github.io/sims/Rasante/Rasante.html">
+  <img src="assets/thumbs/rasante.jpg" alt="Rasante Malvinas 1982 Simulador 3D" width="100%" />
+</a>
+
+Simulador aeronáutico 3D en homenaje a los pilotos de la Fuerza Aérea Argentina y la Aviación Naval en 1982: vuelo rasante sobre el Atlántico Sur y misiones históricas.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Rasante/Rasante.html) · [📄 **HTML en GitHub**](Rasante/Rasante.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>

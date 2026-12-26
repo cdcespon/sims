@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 Missions & Launch Vehicles (8)
+## 🚀 Missions & Launch Vehicles (9)
 
 <table>
 <tr>
@@ -120,6 +120,22 @@ Space Shuttle Discovery launch and orbital deployment of the Hubble Space Telesc
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Sputnik 1 · First Artificial Satellite
+<a href="https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html">
+  <img src="assets/thumbs/sputnik1.jpg" alt="Sputnik 1 3D Simulator" width="100%" />
+</a>
+
+From the assembly hall to orbit: 3D reconstruction of R-7 integration, Baikonur launch, and the historic 92 days of the first artificial satellite.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html) · [📄 **HTML on GitHub**](Sputnik_1/Sputnik_1_Simulador.html) · 🎬 *YouTube video coming soon*
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ---
@@ -151,6 +167,29 @@ Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior 
 
 [▶ **Launch Live**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML on GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · 🎬 *YouTube video coming soon*
 
+</td>
+</tr>
+</table>
+
+---
+
+## ✈️ Historic Aviation (1)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Rasante · Malvinas 1982
+<a href="https://cdcespon.github.io/sims/Rasante/Rasante.html">
+  <img src="assets/thumbs/rasante.jpg" alt="Rasante Malvinas 1982 3D Simulator" width="100%" />
+</a>
+
+3D aviation simulator honoring Argentine Air Force and Naval Aviation pilots of 1982: sea-skimming flights over the South Atlantic and historic missions.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Rasante/Rasante.html) · [📄 **HTML on GitHub**](Rasante/Rasante.html) · 🎬 *YouTube video coming soon*
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>

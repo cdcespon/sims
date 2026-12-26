@@ -1,49 +1,75 @@
-# YouTube Metadata — Starship: Vuelo Integrado
+# YouTube — Starship: Vuelo Integrado (Episodio #1)
 
-## Título sugerido
+## Archivo de video a subir
+`c:\Development\Antigravity\Simuladores\Starship\youtube\Starship_Sim_Promo.mp4`
+
+## Miniatura recomendada
+`c:\Development\Antigravity\Simuladores\assets\thumbs\starship.jpg`
+
+---
+
+## Título
 Simulador 3D de Starship en un SOLO archivo HTML 🚀 (38 cámaras, físicas y captura en torre) | Serie de Simuladores #1
 
-## Descripción
-¿Te imaginas controlar un vuelo completo de Starship directamente desde tu navegador, sin instalar nada?
+---
 
-Este simulador interactivo en 3D forma parte de nuestra **Serie de Simuladores**, donde cada entrega es **un único archivo HTML autocontenido**: no requiere servidores, descargas pesadas ni instalaciones. Solo descarga el archivo, haz doble clic para abrirlo en Chrome, Edge o Firefox y explora toda la misión en tiempo real.
+## Descripción (lista para copiar y pegar)
+¿Te imaginas controlar un vuelo completo de Starship directamente desde tu navegador, sin instalar absolutamente nada?
 
-🔗 **Descarga / Prueba el simulador aquí:** https://cdcespon.github.io/sims/Starship/Starship_Sim.html
-🌐 **Galería completa de la serie:** https://cdcespon.github.io/sims/
+En este video te presento el primer episodio de mi **Serie de Simuladores Espaciales 3D**, un proyecto personal donde cada simulador está construido como **un único archivo HTML autocontenido** (Three.js + WebGL + física de misión + telemetría + audio). Puedes abrirlo con un clic en tu navegador o descargar el archivo para usarlo incluso sin internet.
 
-☕ **¿Te gustaría apoyar esta serie de simuladores gratuitos?**
-• Internacional (USD): https://ko-fi.com/cdcespon
-• Argentina (pesos): https://cafecito.app/cdcespon
+🚀 **Prueba el simulador de Starship en vivo:**
+https://cdcespon.github.io/sims/Starship/Starship_Sim.html
 
-✨ **¿Qué incluye este simulador?**
-• Archivo HTML 100 % autocontenido (funciona incluso sin conexión a internet)
-• Misión completa en 16 fases: cuenta regresiva, 33 motores Raptor, separación en caliente, captura del propulsor en Torre A, despliegue de 26 satélites, reingreso con plasma hipersónico y captura de la nave en Torre B
-• 38 cámaras en vivo (tierra, torres, drones, a bordo y satélite) + telemetría y PiP
-• Control total de cámara con el mouse: **clic + arrastrar** para orbitar 360° y **rueda del mouse** para acercar o alejar en cualquier momento
+🌐 **Explora la galería completa en GitHub Pages (¡hay 10 simuladores disponibles y seguiremos publicando los videos de cada uno!):**
+https://cdcespon.github.io/sims/
+
+📂 **Código fuente y archivos HTML en GitHub:**
+https://github.com/cdcespon/sims
+
+✨ **¿Qué incluye este simulador de Starship?**
+• Misión completa en 16 fases: cuenta regresiva, 33 motores Raptor, separación en caliente, captura del propulsor en Torre A, despliegue de 26 satélites, reingreso con plasma hipersónico y captura final de la nave en Torre B.
+• 38 cámaras en vivo (tierra, torres, drones, a bordo y satélite) + telemetría en tiempo real y vista PiP.
+• Control total de cámara con el mouse: a diferencia de una transmisión en vivo tradicional con un ángulo fijo, aquí puedes **arrastrar con el mouse para orbitar 360°** y usar **la rueda para hacer zoom** en cualquier momento del vuelo.
+
+🛰️ **Próximos simuladores que se irán publicando en el canal:**
+Apolo 11 · ARSAT-1 · Falcon 9 & Crew Dragon · Falcon Heavy · New Glenn · SLS Artemis II · STS-31 Discovery & Hubble · Recorrido 3D por la ISS · Recorrido 3D por Tiangong.
+¡Suscríbete y activa la campanita para no perderte los próximos lanzamientos!
 
 ⏱️ **Capítulos:**
 00:00 Despegue con 33 motores Raptor
 00:09 Separación en caliente y 38 cámaras en vivo
-00:17 Control interactivo de cámara con el mouse
+00:17 Control interactivo de cámara 360° con el mouse
 00:31 Retorno y captura del propulsor en Torre A
 00:38 Órbita terrestre y despliegue de 26 satélites
 00:46 Reingreso atmosférico con plasma 3D
 00:55 Maniobra de giro y captura en Torre B
 01:02 Próximos simuladores de la serie
 
-👍 Si te gustó, dale **Me gusta**, **Suscríbete** y activa la campanita para no perderte el próximo simulador de la serie. ¿Qué simulador te gustaría ver después? ¡Te leo en los comentarios!
+☕ **¿Te gustaría apoyar esta serie de simuladores 100 % gratuitos?**
+• Internacional (USD · Ko-fi): https://ko-fi.com/cdcespon
+• Argentina (pesos · Cafecito): https://cafecito.app/cdcespon
 
-*Nota: Simulador personal interactivo, no afiliado a SpaceX.*
+*Nota: Simulador personal interactivo con fines educativos y de divulgación, no afiliado a SpaceX.*
 
-#Starship #Simulador3D #SpaceX #HTML #ThreeJS #SimulacionEspacial #Programacion
+#Starship #SpaceX #Simulador3D #HTML5 #ThreeJS #WebGL #SimulacionEspacial #Programacion
 
 ---
 
-## Primer comentario fijado
-🚀 **Descarga / prueba gratis el simulador de Starship aquí:** `[PEGAR ENLACE]`
+## Etiquetas (Tags de YouTube Studio)
+starship simulador, simulador starship 3d, spacex starship, simulador espacial navegador, simulador html, threejs, webgl 3d, mechazilla captura, super heavy, simuladores espaciales, programacion webgl, apolo 11 simulador, falcon heavy simulador, serie de simuladores
 
-Es **un solo archivo HTML autocontenido**: no tenés que instalar nada, solo hacé doble clic y se abre directo en tu navegador (funciona incluso sin internet).
+---
+
+## Primer comentario fijado (publicar y fijar apenas suba el video)
+🚀 **Prueba el simulador de Starship directo en tu navegador (1 clic):**
+https://cdcespon.github.io/sims/Starship/Starship_Sim.html
+
+🌐 **Y aquí tienes la galería con los 10 simuladores de la serie (Apolo 11, ARSAT-1, Falcon 9, Falcon Heavy, New Glenn, SLS Artemis II, Discovery/Hubble, ISS y Tiangong):**
+https://cdcespon.github.io/sims/
+
+Cada uno es **un solo archivo HTML autocontenido**: no tenés que instalar nada y funciona incluso sin internet.
 
 🖱️ **Tip:** arrastrá con el mouse para orbitar 360° y usá la rueda para hacer zoom en cualquier momento del vuelo.
 
-¿Qué otro simulador te gustaría ver en el próximo video de la serie? ¡Dejalo en los comentarios! 👇
+¿Cuál de los otros simuladores te gustaría ver primero en el próximo video? ¡Te leo! 👇
