@@ -1,0 +1,181 @@
+<div align="center">
+
+# 🚀 Serie de Simuladores Espaciales 3D
+
+**🇪🇸 Español** | [🇺🇸 Read in English](README.en.md)
+
+[![Abrir en GitHub Pages](https://img.shields.io/badge/🌐_Abrir_Galería_en_Vivo-GitHub_Pages-ffad42?style=for-the-badge)](https://cdcespon.github.io/sims/)
+[![HTML Autocontenido](https://img.shields.io/badge/📄_1_Solo_Archivo-HTML5_+_Three.js-4fd6c4?style=for-the-badge)](#cómo-funcionan)
+
+*Colección de simuladores espaciales interactivos en 3D construidos como **un único archivo HTML autocontenido** cada uno. Cero instalaciones, cero servidores: abre cualquiera directo en tu navegador o descárgalo para usarlo incluso sin internet.*
+
+</div>
+
+---
+
+## 🚀 Misiones y Lanzadores (8)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Starship · Vuelo Integrado
+<a href="https://cdcespon.github.io/sims/Starship/Starship_Sim.html">
+  <img src="assets/thumbs/starship.jpg" alt="Starship Simulador 3D" width="100%" />
+</a>
+
+16 fases completas: 33 motores Raptor, separación en caliente, captura del propulsor en Torre A, despliegue de 26 satélites, plasma hipersónico y captura en Torre B.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Starship/Starship_Sim.html) · [📄 **HTML en GitHub**](Starship/Starship_Sim.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+
+### Apolo 11 · Misión Lunar
+<a href="https://cdcespon.github.io/sims/Apolo_11/Apolo_11_Sim.html">
+  <img src="assets/thumbs/apolo11.jpg" alt="Apolo 11 Simulador 3D" width="100%" />
+</a>
+
+El vuelo histórico del Saturn V hacia la Luna: despegue, inyección translunar, alunizaje del módulo Eagle y regreso a la Tierra.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Apolo_11/Apolo_11_Sim.html) · [📄 **HTML en GitHub**](Apolo_11/Apolo_11_Sim.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ARSAT-1 · Misión Geoestacionaria
+<a href="https://cdcespon.github.io/sims/ARSAT-1/ARSAT-1_Simulador.html">
+  <img src="assets/thumbs/arsat1.jpg" alt="ARSAT-1 Simulador 3D" width="100%" />
+</a>
+
+Simulador interactivo del primer satélite geoestacionario argentino de telecomunicaciones: lanzamiento, transferencia y puesta en órbita.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/ARSAT-1/ARSAT-1_Simulador.html) · [📄 **HTML en GitHub**](ARSAT-1/ARSAT-1_Simulador.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+
+### Falcon 9 y Crew Dragon
+<a href="https://cdcespon.github.io/sims/Falcon9_Dragon/Falcon9_Dragon_Sim.html">
+  <img src="assets/thumbs/falcon9.jpg" alt="Falcon 9 y Dragon Simulador 3D" width="100%" />
+</a>
+
+Lanzamiento orbital con separación de etapa, aterrizaje autónomo del propulsor Falcon 9 y misión de la cápsula Crew Dragon.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [📄 **HTML en GitHub**](Falcon9_Dragon/Falcon9_Dragon_Sim.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Falcon Heavy · Cofia Extendida
+<a href="https://cdcespon.github.io/sims/Falcon_Heavy/Falcon_Heavy_Sim.html">
+  <img src="assets/thumbs/falcon_heavy.jpg" alt="Falcon Heavy Simulador 3D" width="100%" />
+</a>
+
+27 motores Merlin en triple núcleo, separación sincronizada de los propulsores laterales y aterrizaje simultáneo.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Falcon_Heavy/Falcon_Heavy_Sim.html) · [📄 **HTML en GitHub**](Falcon_Heavy/Falcon_Heavy_Sim.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+
+### New Glenn · Vuelo Orbital
+<a href="https://cdcespon.github.io/sims/New_Glenn/New_Glenn_Sim.html">
+  <img src="assets/thumbs/new_glenn.jpg" alt="New Glenn Simulador 3D" width="100%" />
+</a>
+
+Simulador 3D del lanzador pesado reutilizable New Glenn con motores BE-4, separación de etapa y descenso del propulsor.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/New_Glenn/New_Glenn_Sim.html) · [📄 **HTML en GitHub**](New_Glenn/New_Glenn_Sim.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### SLS · Artemis II
+<a href="https://cdcespon.github.io/sims/SLS_Artemis_II/SLS_Artemis_II.html">
+  <img src="assets/thumbs/sls_artemis2.jpg" alt="SLS Artemis II Simulador 3D" width="100%" />
+</a>
+
+Misión tripulada lunar a bordo del Space Launch System y la nave Orion con trayectoria de retorno libre alrededor de la Luna.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/SLS_Artemis_II/SLS_Artemis_II.html) · [📄 **HTML en GitHub**](SLS_Artemis_II/SLS_Artemis_II.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+
+### STS-31 · Discovery y Hubble
+<a href="https://cdcespon.github.io/sims/STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html">
+  <img src="assets/thumbs/sts31_hubble.jpg" alt="STS-31 Discovery y Hubble Simulador 3D" width="100%" />
+</a>
+
+Lanzamiento del transbordador espacial Discovery y despliegue orbital del Telescopio Espacial Hubble.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [📄 **HTML en GitHub**](STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛰️ Recorridos 3D de Estaciones Espaciales (2)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Estación Espacial Internacional (ISS)
+<a href="https://cdcespon.github.io/sims/ISS_Recorrido/ISS_Recorrido.html">
+  <img src="assets/thumbs/iss.jpg" alt="ISS Recorrido Virtual 3D" width="100%" />
+</a>
+
+Recorrido virtual 3D por el exterior y los módulos interiores de la Estación Espacial Internacional orbitando la Tierra.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/ISS_Recorrido/ISS_Recorrido.html) · [📄 **HTML en GitHub**](ISS_Recorrido/ISS_Recorrido.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+
+### Estación Espacial Tiangong
+<a href="https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html">
+  <img src="assets/thumbs/tiangong.jpg" alt="Tiangong Recorrido Virtual 3D" width="100%" />
+</a>
+
+Explora en primera persona los módulos Tianhe, Wentian y Mengtian y el exterior de la estación espacial china en órbita.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML en GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⚙️ Cómo funcionan
+
+- **Un solo archivo HTML autocontenido:** cada simulador incluye su motor 3D (Three.js + WebGL), shaders, físicas, telemetría y audio procedural en un único archivo `.html`.
+- **Sin instalaciones ni servidores:** puedes abrirlos en vivo desde [GitHub Pages](https://cdcespon.github.io/sims/) o descargar el `.html` y hacer doble clic en Chrome, Edge o Firefox (funciona incluso sin conexión).
+- **Control total de cámara con el mouse:**
+  - **Clic izquierdo + arrastrar:** orbitar libremente 360° alrededor del vehículo o mirar en el recorrido.
+  - **Rueda del mouse:** acercar o alejar el zoom en tiempo real.
+  - **Tecla `H`:** ver todos los atajos y cámaras disponibles en cada simulador.
+
+---
+
+## ☕ Apoya el proyecto
+
+Todos los simuladores son **100 % gratuitos**. Si querés apoyar la creación de nuevos simuladores de la serie:
+
+[![Ko-fi (Internacional)](https://img.shields.io/badge/☕_Ko--fi-Internacional_(USD)-13C3FF?style=for-the-badge)](https://ko-fi.com/cdcespon)
+[![Cafecito (Argentina)](https://img.shields.io/badge/🇦🇷_Cafecito-Argentina_(ARS)-4F46E5?style=for-the-badge)](https://cafecito.app/cdcespon)
+[![itch.io](https://img.shields.io/badge/🎮_itch.io-Gratis_+_Aportes_Voluntarios-FA5C5C?style=for-the-badge)](https://cdcespon.itch.io)
+
+---
+
+*Nota: Simuladores personales interactivos con fines educativos y de divulgación, no afiliados a ninguna agencia o empresa espacial.*

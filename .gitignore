@@ -1,0 +1,15 @@
+# Secrets & environment
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Heavy generated media (keep repo fast for GitHub Pages)
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.wav
+**/*.mp3
+**/previews/
