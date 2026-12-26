@@ -10,7 +10,6 @@ Este simulador interactivo en 3D forma parte de nuestra **Serie de Simuladores**
 
 🔗 **Descarga / Prueba el simulador aquí:** https://cdcespon.github.io/sims/Starship/Starship_Sim.html
 🌐 **Galería completa de la serie:** https://cdcespon.github.io/sims/
-🎮 **También disponible gratis en itch.io:** https://cdcespon.itch.io
 
 ☕ **¿Te gustaría apoyar esta serie de simuladores gratuitos?**
 • Internacional (USD): https://ko-fi.com/cdcespon

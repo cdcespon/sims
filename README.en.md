@@ -174,7 +174,6 @@ All simulators are **100% free**. If you'd like to support upcoming simulators i
 
 [![Ko-fi (International)](https://img.shields.io/badge/☕_Ko--fi-International_(USD)-13C3FF?style=for-the-badge)](https://ko-fi.com/cdcespon)
 [![Cafecito (Argentina)](https://img.shields.io/badge/🇦🇷_Cafecito-Argentina_(ARS)-4F46E5?style=for-the-badge)](https://cafecito.app/cdcespon)
-[![itch.io](https://img.shields.io/badge/🎮_itch.io-Free_+_Pay_What_You_Want-FA5C5C?style=for-the-badge)](https://cdcespon.itch.io)
 
 ---
 
