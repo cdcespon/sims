@@ -26,7 +26,7 @@
 
 16 full mission phases: 33 Raptor engines, hot-staging, Super Heavy Tower A catch, 26-satellite deployment, hypersonic plasma reentry, and Tower B catch.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Starship/Starship_Sim.html) · [📄 **HTML on GitHub**](Starship/Starship_Sim.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Starship/Starship_Sim.html) · [📄 **HTML on GitHub**](Starship/Starship_Sim.html) · [🎬 **Watch on YouTube**](https://youtu.be/XLA7dtem6CM)
 
 </td>
 <td width="50%" valign="top">
@@ -52,7 +52,7 @@ Relive the historic Saturn V flight to the Moon: launch, translunar injection, E
 
 Interactive simulator of Argentina's first geostationary communications satellite: launch, transfer orbit, and station deployment.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/ARSAT-1/ARSAT-1_Simulador.html) · [📄 **HTML on GitHub**](ARSAT-1/ARSAT-1_Simulador.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/ARSAT-1/ARSAT-1_Simulador.html) · [📄 **HTML on GitHub**](ARSAT-1/ARSAT-1_Simulador.html) · [🎬 **Watch on YouTube**](https://youtu.be/39ad6hTAegQ)
 
 </td>
 <td width="50%" valign="top">
@@ -116,7 +116,7 @@ Crewed lunar flyby aboard the Space Launch System and Orion spacecraft on a free
 
 Space Shuttle Discovery launch and orbital deployment of the Hubble Space Telescope.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [📄 **HTML on GitHub**](STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [📄 **HTML on GitHub**](STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [🎬 **Watch on YouTube**](https://youtu.be/0qRw94KC5rU)
 
 </td>
 </tr>
@@ -153,7 +153,7 @@ From the assembly hall to orbit: 3D reconstruction of R-7 integration, Baikonur 
 
 Interactive 3D virtual tour of the exterior and interior modules of the International Space Station orbiting Earth.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/ISS_Recorrido/ISS_Recorrido.html) · [📄 **HTML on GitHub**](ISS_Recorrido/ISS_Recorrido.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/ISS_Recorrido/ISS_Recorrido.html) · [📄 **HTML on GitHub**](ISS_Recorrido/ISS_Recorrido.html) · [🎬 **Watch on YouTube**](https://youtu.be/IQhFnLYB0gc)
 
 </td>
 <td width="50%" valign="top">

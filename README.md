@@ -26,7 +26,7 @@
 
 16 fases completas: 33 motores Raptor, separación en caliente, captura del propulsor en Torre A, despliegue de 26 satélites, plasma hipersónico y captura en Torre B.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Starship/Starship_Sim.html) · [📄 **HTML en GitHub**](Starship/Starship_Sim.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Starship/Starship_Sim.html) · [📄 **HTML en GitHub**](Starship/Starship_Sim.html) · [🎬 **Ver en YouTube**](https://youtu.be/XLA7dtem6CM)
 
 </td>
 <td width="50%" valign="top">
@@ -52,7 +52,7 @@ El vuelo histórico del Saturn V hacia la Luna: despegue, inyección translunar,
 
 Simulador interactivo del primer satélite geoestacionario argentino de telecomunicaciones: lanzamiento, transferencia y puesta en órbita.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/ARSAT-1/ARSAT-1_Simulador.html) · [📄 **HTML en GitHub**](ARSAT-1/ARSAT-1_Simulador.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/ARSAT-1/ARSAT-1_Simulador.html) · [📄 **HTML en GitHub**](ARSAT-1/ARSAT-1_Simulador.html) · [🎬 **Ver en YouTube**](https://youtu.be/39ad6hTAegQ)
 
 </td>
 <td width="50%" valign="top">
@@ -116,7 +116,7 @@ Misión tripulada lunar a bordo del Space Launch System y la nave Orion con tray
 
 Lanzamiento del transbordador espacial Discovery y despliegue orbital del Telescopio Espacial Hubble.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [📄 **HTML en GitHub**](STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [📄 **HTML en GitHub**](STS-31_Discovery_Hubble/STS-31_Discovery_Hubble.html) · [🎬 **Ver en YouTube**](https://youtu.be/0qRw94KC5rU)
 
 </td>
 </tr>
@@ -153,7 +153,7 @@ Del taller a la órbita: reconstrucción 3D de la integración del cohete R-7, e
 
 Recorrido virtual 3D por el exterior y los módulos interiores de la Estación Espacial Internacional orbitando la Tierra.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/ISS_Recorrido/ISS_Recorrido.html) · [📄 **HTML en GitHub**](ISS_Recorrido/ISS_Recorrido.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/ISS_Recorrido/ISS_Recorrido.html) · [📄 **HTML en GitHub**](ISS_Recorrido/ISS_Recorrido.html) · [🎬 **Ver en YouTube**](https://youtu.be/IQhFnLYB0gc)
 
 </td>
 <td width="50%" valign="top">
