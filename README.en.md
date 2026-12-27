@@ -104,7 +104,7 @@ Orbital launch with stage separation, autonomous Falcon 9 booster landing, and C
 
 Crewed lunar flyby aboard the Space Launch System and Orion spacecraft on a free-return trajectory around the Moon.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/SLS_Artemis_II/SLS_Artemis_II.html) · [📄 **HTML on GitHub**](SLS_Artemis_II/SLS_Artemis_II.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/SLS_Artemis_II/SLS_Artemis_II.html) · [📄 **HTML on GitHub**](SLS_Artemis_II/SLS_Artemis_II.html) · [🎬 **Watch on YouTube**](https://youtu.be/iumeftrr6vw)
 
 </td>
 <td width="50%" valign="top">

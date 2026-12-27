@@ -104,7 +104,7 @@ Simulador 3D del lanzador pesado reutilizable New Glenn con motores BE-4, separa
 
 Misión tripulada lunar a bordo del Space Launch System y la nave Orion con trayectoria de retorno libre alrededor de la Luna.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/SLS_Artemis_II/SLS_Artemis_II.html) · [📄 **HTML en GitHub**](SLS_Artemis_II/SLS_Artemis_II.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/SLS_Artemis_II/SLS_Artemis_II.html) · [📄 **HTML en GitHub**](SLS_Artemis_II/SLS_Artemis_II.html) · [🎬 **Ver en YouTube**](https://youtu.be/iumeftrr6vw)
 
 </td>
 <td width="50%" valign="top">
