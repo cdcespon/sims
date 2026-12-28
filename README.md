@@ -156,7 +156,7 @@ Simulador 3D educativo del motor cohete Raptor en sus tres versiones: anatomía,
 
 Simulación conceptual 3D del cohete reutilizable argentino Kaiken 1A (Crux Aerospace): 12 motores RK-1 de LOX/etanol, banco de pruebas, inspección, configurador y retorno de primera etapa.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html) · [📄 **HTML en GitHub**](Kaiken_1A/Kaiken_1A.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html) · [📄 **HTML en GitHub**](Kaiken_1A/Kaiken_1A.html) · [🎬 **Ver en YouTube**](https://youtu.be/WzxpQU9pelQ)
 
 </td>
 <td width="50%" valign="top">
@@ -168,7 +168,7 @@ Simulación conceptual 3D del cohete reutilizable argentino Kaiken 1A (Crux Aero
 
 Simulador 3D completo de programa espacial: Academia con teoría y vuelo a la Luna y Marte, Taller de naves pieza por pieza, Planificador interplanetario y modo carrera.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Perigeo/Perigeo.html) · [📄 **HTML en GitHub**](Perigeo/Perigeo.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Perigeo/Perigeo.html) · [📄 **HTML en GitHub**](Perigeo/Perigeo.html) · [🎬 **Ver en YouTube**](https://youtu.be/Ks6xJgNFSXk)
 
 </td>
 </tr>

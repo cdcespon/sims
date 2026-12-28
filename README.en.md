@@ -156,7 +156,7 @@ Educational 3D simulator of the Raptor rocket engine across all three generation
 
 3D conceptual simulation of the Argentine reusable rocket Kaiken 1A (Crux Aerospace): 12 LOX/ethanol RK-1 engines, test stand, inspection, configurator, and first-stage recovery.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html) · [📄 **HTML on GitHub**](Kaiken_1A/Kaiken_1A.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html) · [📄 **HTML on GitHub**](Kaiken_1A/Kaiken_1A.html) · [🎬 **Watch on YouTube**](https://youtu.be/WzxpQU9pelQ)
 
 </td>
 <td width="50%" valign="top">
@@ -168,7 +168,7 @@ Educational 3D simulator of the Raptor rocket engine across all three generation
 
 Full 3D space program simulator: Academy with theory and flights to the Moon and Mars, piece-by-piece spacecraft Workshop, interplanetary Planner, and career mode.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Perigeo/Perigeo.html) · [📄 **HTML on GitHub**](Perigeo/Perigeo.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Perigeo/Perigeo.html) · [📄 **HTML on GitHub**](Perigeo/Perigeo.html) · [🎬 **Watch on YouTube**](https://youtu.be/Ks6xJgNFSXk)
 
 </td>
 </tr>
