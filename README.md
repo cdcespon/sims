@@ -78,7 +78,7 @@ Lanzamiento orbital con separación de etapa, aterrizaje autónomo del propulsor
 
 27 motores Merlin en triple núcleo, separación sincronizada de los propulsores laterales y aterrizaje simultáneo.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Falcon_Heavy/Falcon_Heavy_Sim.html) · [📄 **HTML en GitHub**](Falcon_Heavy/Falcon_Heavy_Sim.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Falcon_Heavy/Falcon_Heavy_Sim.html) · [📄 **HTML en GitHub**](Falcon_Heavy/Falcon_Heavy_Sim.html) · [🎬 **Ver en YouTube**](https://youtu.be/CbKORwedpDk)
 
 </td>
 <td width="50%" valign="top">

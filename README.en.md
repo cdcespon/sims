@@ -78,7 +78,7 @@ Orbital launch with stage separation, autonomous Falcon 9 booster landing, and C
 
 27 Merlin engines across three cores, synchronized side-booster separation, and dual booster landings.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Falcon_Heavy/Falcon_Heavy_Sim.html) · [📄 **HTML on GitHub**](Falcon_Heavy/Falcon_Heavy_Sim.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Falcon_Heavy/Falcon_Heavy_Sim.html) · [📄 **HTML on GitHub**](Falcon_Heavy/Falcon_Heavy_Sim.html) · [🎬 **Watch on YouTube**](https://youtu.be/CbKORwedpDk)
 
 </td>
 <td width="50%" valign="top">
