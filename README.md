@@ -196,7 +196,56 @@ Explora en primera persona los módulos Tianhe, Wentian y Mengtian y el exterior
 
 Simulador aeronáutico 3D en homenaje a los pilotos de la Fuerza Aérea Argentina y la Aviación Naval en 1982: vuelo rasante sobre el Atlántico Sur y misiones históricas.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Rasante/Rasante.html) · [📄 **HTML en GitHub**](Rasante/Rasante.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Rasante/Rasante.html) · [📄 **HTML en GitHub**](Rasante/Rasante.html)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
+
+---
+
+## ⚓ Historia Naval (3)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Admiral Graf Spee · 1939
+<a href="https://cdcespon.github.io/sims/Graf_Spee_1939/Graf_Spee_1939.html">
+  <img src="assets/thumbs/graf_spee.jpg" alt="Admiral Graf Spee 1939 Simulador 3D" width="100%" />
+</a>
+
+Reconstrucción histórica 3D de la campaña del acorazado de bolsillo Admiral Graf Spee y la Batalla del Río de la Plata frente a Montevideo.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Graf_Spee_1939/Graf_Spee_1939.html) · [📄 **HTML en GitHub**](Graf_Spee_1939/Graf_Spee_1939.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Bismarck · Mayo de 1941
+<a href="https://cdcespon.github.io/sims/Bismarck_1941/Bismarck_1941.html">
+  <img src="assets/thumbs/bismarck_1941.jpg" alt="Bismarck 1941 Simulador 3D" width="100%" />
+</a>
+
+Simulador histórico 3D de la operación Rheinübung: el Estrecho de Dinamarca, la persecución en el Atlántico Norte y el combate final del acorazado Bismarck.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Bismarck_1941/Bismarck_1941.html) · [📄 **HTML en GitHub**](Bismarck_1941/Bismarck_1941.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Batalla de Midway · 1942
+<a href="https://cdcespon.github.io/sims/Midway_1942/midway_sim.html">
+  <img src="assets/thumbs/midway_1942.jpg" alt="Batalla de Midway 1942 Simulador 3D" width="100%" />
+</a>
+
+Simulador histórico 3D de la decisiva batalla aeronaval del Pacífico del 3 al 7 de junio de 1942: portaaviones, escuadrillas y maniobras en alta mar.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Midway_1942/midway_sim.html) · [📄 **HTML en GitHub**](Midway_1942/midway_sim.html)
 
 </td>
 <td width="50%" valign="top">

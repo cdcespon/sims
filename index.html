@@ -361,7 +361,7 @@
       <div class="spec-table">
         <div class="spec-row">
           <span class="spec-key" data-i18n="sp1k">Catálogo</span>
-          <span class="spec-val" data-i18n="sp1v">13 simuladores (10 misiones/motores · 2 estaciones · 1 aviación)</span>
+          <span class="spec-val" data-i18n="sp1v">16 simuladores (10 misiones/motores · 2 estaciones · 1 aviación · 3 navales)</span>
         </div>
         <div class="spec-row">
           <span class="spec-key" data-i18n="sp2k">Formato</span>
@@ -382,10 +382,11 @@
   <div class="container">
     <section class="controls">
       <div class="tabs">
-        <button class="tab-btn active" data-filter="all" type="button" data-i18n="filterAll">Todos (13)</button>
+        <button class="tab-btn active" data-filter="all" type="button" data-i18n="filterAll">Todos (16)</button>
         <button class="tab-btn" data-filter="mission" type="button" data-i18n="filterMissions">Misiones (10)</button>
         <button class="tab-btn" data-filter="station" type="button" data-i18n="filterStations">Estaciones (2)</button>
         <button class="tab-btn" data-filter="aviation" type="button" data-i18n="filterAviation">Aviación (1)</button>
+        <button class="tab-btn" data-filter="naval" type="button" data-i18n="filterNaval">Naval (3)</button>
       </div>
       <input class="search-input" id="search" type="search" placeholder="Filtrar..." data-i18n-placeholder="searchPh" />
     </section>
@@ -599,6 +600,7 @@
         file: "Rasante.html",
         thumb: "assets/thumbs/rasante.jpg",
         youtubeUrl: "",
+        webOnly: true,
         title: { es: "Rasante · Malvinas 1982", en: "Rasante · Malvinas 1982" },
         desc: {
           es: "Simulador aeronáutico 3D en homenaje a los pilotos de la Fuerza Aérea Argentina y la Aviación Naval en 1982: vuelo rasante sobre el Atlántico Sur y misiones históricas.",
@@ -619,6 +621,51 @@
           en: "Educational 3D simulator of the Raptor rocket engine across all three generations: anatomy, live cutaway, side-by-side scale comparison, test stand with thermal view, and 24 missions."
         },
         specs: { es: "RAPTOR 1 · 2 · 3 · CORTE 3D · BANCO DE PRUEBAS", en: "RAPTOR 1 · 2 · 3 · 3D CUTAWAY · TEST STAND" }
+      },
+      {
+        num: "14",
+        category: "naval",
+        folder: "Graf_Spee_1939",
+        file: "Graf_Spee_1939.html",
+        thumb: "assets/thumbs/graf_spee.jpg",
+        youtubeUrl: "",
+        webOnly: true,
+        title: { es: "Admiral Graf Spee · 1939", en: "Admiral Graf Spee · 1939" },
+        desc: {
+          es: "Reconstrucción histórica 3D de la campaña del acorazado de bolsillo Admiral Graf Spee y la Batalla del Río de la Plata frente a Montevideo.",
+          en: "3D historical reconstruction of the pocket battleship Admiral Graf Spee's campaign and the Battle of the River Plate off Montevideo."
+        },
+        specs: { es: "HISTORIA NAVAL · 1939 · RÍO DE LA PLATA", en: "NAVAL HISTORY · 1939 · RIVER PLATE" }
+      },
+      {
+        num: "15",
+        category: "naval",
+        folder: "Bismarck_1941",
+        file: "Bismarck_1941.html",
+        thumb: "assets/thumbs/bismarck_1941.jpg",
+        youtubeUrl: "",
+        webOnly: true,
+        title: { es: "Bismarck · Mayo de 1941", en: "Bismarck · May 1941" },
+        desc: {
+          es: "Simulador histórico 3D de la operación Rheinübung: el Estrecho de Dinamarca, la persecución en el Atlántico Norte y el combate final del acorazado Bismarck.",
+          en: "3D historical simulator of Operation Rheinübung: the Denmark Strait, the North Atlantic pursuit, and the final battle of battleship Bismarck."
+        },
+        specs: { es: "HISTORIA NAVAL · 1941 · ATLÁNTICO NORTE", en: "NAVAL HISTORY · 1941 · NORTH ATLANTIC" }
+      },
+      {
+        num: "16",
+        category: "naval",
+        folder: "Midway_1942",
+        file: "midway_sim.html",
+        thumb: "assets/thumbs/midway_1942.jpg",
+        youtubeUrl: "",
+        webOnly: true,
+        title: { es: "Batalla de Midway · 1942", en: "Battle of Midway · 1942" },
+        desc: {
+          es: "Simulador histórico 3D de la decisiva batalla aeronaval del Pacífico del 3 al 7 de junio de 1942: portaaviones, escuadrillas y maniobras en alta mar.",
+          en: "3D historical simulator of the decisive Pacific carrier battle of June 3–7, 1942: aircraft carriers, air wings, and fleet maneuvers."
+        },
+        specs: { es: "HISTORIA NAVAL · 1942 · PACÍFICO", en: "NAVAL HISTORY · 1942 · PACIFIC" }
       }
     ];
 
@@ -629,18 +676,20 @@
         kicker: "ARCHIVO INTERACTIVO · WEBGL / THREE.JS",
         heroTitle: "Simuladores espaciales 3D en un solo archivo HTML.",
         heroDesc: "Misiones históricas, lanzadores modernos y estaciones orbitales ejecutándose directamente en el navegador, sin servidores ni dependencias externas. Arrastra con el mouse para orbitar 360° y usa la rueda para hacer zoom en tiempo real.",
-        sp1k: "Catálogo", sp1v: "13 simuladores (10 misiones/motores · 2 estaciones · 1 aviación)",
+        sp1k: "Catálogo", sp1v: "16 simuladores (10 misiones/motores · 2 estaciones · 1 aviación · 3 navales)",
         sp2k: "Formato", sp2v: "HTML autocontenido · funciona offline",
         sp3k: "Cámara", sp3v: "Órbita 360° + zoom + vistas a bordo",
         sp4k: "Acceso", sp4v: "Gratuito · código en GitHub",
-        filterAll: "Todos (13)",
+        filterAll: "Todos (16)",
         filterMissions: "Misiones (10)",
         filterStations: "Estaciones (2)",
         filterAviation: "Aviación (1)",
+        filterNaval: "Naval (3)",
         searchPh: "Filtrar simulador...",
         catMission: "MISIÓN",
         catStation: "ESTACIÓN",
         catAviation: "AVIACIÓN",
+        catNaval: "NAVAL",
         btnPlay: "Abrir simulador",
         btnYt: "YouTube ↗",
         btnYtSoon: "YouTube (próx.)",
@@ -660,18 +709,20 @@
         kicker: "INTERACTIVE ARCHIVE · WEBGL / THREE.JS",
         heroTitle: "3D space simulators in a single HTML file.",
         heroDesc: "Historic missions, modern launch vehicles, and orbital stations running directly in your browser — no servers, no external dependencies. Drag with your mouse to orbit 360° and scroll to zoom in real time.",
-        sp1k: "Catalog", sp1v: "13 simulators (10 missions/engines · 2 stations · 1 aviation)",
+        sp1k: "Catalog", sp1v: "16 simulators (10 missions/engines · 2 stations · 1 aviation · 3 naval)",
         sp2k: "Format", sp2v: "Self-contained HTML · works offline",
         sp3k: "Camera", sp3v: "360° orbit + zoom + onboard views",
         sp4k: "Access", sp4v: "Free · source on GitHub",
-        filterAll: "All (13)",
+        filterAll: "All (16)",
         filterMissions: "Missions (10)",
         filterStations: "Stations (2)",
         filterAviation: "Aviation (1)",
+        filterNaval: "Naval (3)",
         searchPh: "Filter simulator...",
         catMission: "MISSION",
         catStation: "STATION",
         catAviation: "AVIATION",
+        catNaval: "NAVAL",
         btnPlay: "Launch",
         btnYt: "YouTube ↗",
         btnYtSoon: "YouTube (soon)",
@@ -721,10 +772,10 @@
       grid.innerHTML = filtered.map(s => {
         const liveUrl = `${s.folder}/${s.file}`;
         const ghUrl = `${REPO_BLOB}${s.folder}/${s.file}`;
-        const catLabel = s.category === "mission" ? dict.catMission : s.category === "station" ? dict.catStation : dict.catAviation;
+        const catLabel = s.category === "mission" ? dict.catMission : s.category === "station" ? dict.catStation : s.category === "aviation" ? dict.catAviation : dict.catNaval;
         const ytLink = s.youtubeUrl
           ? `<a class="link-subtle" data-track="click/youtube/${s.folder}" href="${s.youtubeUrl}" target="_blank" rel="noopener">${dict.btnYt}</a>`
-          : `<span class="link-disabled">${dict.btnYtSoon}</span>`;
+          : s.webOnly ? "" : `<span class="link-disabled">${dict.btnYtSoon}</span>`;
 
         return `
           <article class="card">

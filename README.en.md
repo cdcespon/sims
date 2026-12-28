@@ -196,7 +196,56 @@ Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior 
 
 3D aviation simulator honoring Argentine Air Force and Naval Aviation pilots of 1982: sea-skimming flights over the South Atlantic and historic missions.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Rasante/Rasante.html) · [📄 **HTML on GitHub**](Rasante/Rasante.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Rasante/Rasante.html) · [📄 **HTML on GitHub**](Rasante/Rasante.html)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
+
+---
+
+## ⚓ Naval History (3)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Admiral Graf Spee · 1939
+<a href="https://cdcespon.github.io/sims/Graf_Spee_1939/Graf_Spee_1939.html">
+  <img src="assets/thumbs/graf_spee.jpg" alt="Admiral Graf Spee 1939 3D Simulator" width="100%" />
+</a>
+
+3D historical reconstruction of the pocket battleship Admiral Graf Spee's campaign and the Battle of the River Plate off Montevideo.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Graf_Spee_1939/Graf_Spee_1939.html) · [📄 **HTML on GitHub**](Graf_Spee_1939/Graf_Spee_1939.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Bismarck · May 1941
+<a href="https://cdcespon.github.io/sims/Bismarck_1941/Bismarck_1941.html">
+  <img src="assets/thumbs/bismarck_1941.jpg" alt="Bismarck 1941 3D Simulator" width="100%" />
+</a>
+
+3D historical simulator of Operation Rheinübung: the Denmark Strait, the North Atlantic pursuit, and the final battle of battleship Bismarck.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Bismarck_1941/Bismarck_1941.html) · [📄 **HTML on GitHub**](Bismarck_1941/Bismarck_1941.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Battle of Midway · 1942
+<a href="https://cdcespon.github.io/sims/Midway_1942/midway_sim.html">
+  <img src="assets/thumbs/midway_1942.jpg" alt="Battle of Midway 1942 3D Simulator" width="100%" />
+</a>
+
+3D historical simulator of the decisive Pacific carrier battle of June 3–7, 1942: aircraft carriers, air wings, and fleet maneuvers.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Midway_1942/midway_sim.html) · [📄 **HTML on GitHub**](Midway_1942/midway_sim.html)
 
 </td>
 <td width="50%" valign="top">
