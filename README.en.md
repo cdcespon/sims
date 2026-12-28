@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 Missions, Launch Vehicles & Engines (10)
+## 🚀 Missions, Launch Vehicles & Engines (12)
 
 <table>
 <tr>
@@ -143,6 +143,32 @@ From the assembly hall to orbit: 3D reconstruction of R-7 integration, Baikonur 
 Educational 3D simulator of the Raptor rocket engine across all three generations: anatomy, live cutaway, side-by-side scale comparison, test stand with thermal view, and 24 missions.
 
 [▶ **Launch Live**](https://cdcespon.github.io/sims/Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [📄 **HTML on GitHub**](Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [🎬 **Watch on YouTube**](https://youtu.be/GWkhM8EJB_w)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Kaiken 1A · Argentine Launcher
+<a href="https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html">
+  <img src="assets/thumbs/kaiken_1a.jpg" alt="Kaiken 1A 3D Simulator" width="100%" />
+</a>
+
+3D conceptual simulation of the Argentine reusable rocket Kaiken 1A (Crux Aerospace): 12 LOX/ethanol RK-1 engines, test stand, inspection, configurator, and first-stage recovery.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html) · [📄 **HTML on GitHub**](Kaiken_1A/Kaiken_1A.html) · 🎬 *YouTube video coming soon*
+
+</td>
+<td width="50%" valign="top">
+
+### PERIGEO · Space Program Simulator
+<a href="https://cdcespon.github.io/sims/Perigeo/Perigeo.html">
+  <img src="assets/thumbs/perigeo.jpg" alt="PERIGEO 3D Simulator" width="100%" />
+</a>
+
+Full 3D space program simulator: Academy with theory and flights to the Moon and Mars, piece-by-piece spacecraft Workshop, interplanetary Planner, and career mode.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Perigeo/Perigeo.html) · [📄 **HTML on GitHub**](Perigeo/Perigeo.html) · 🎬 *YouTube video coming soon*
 
 </td>
 </tr>

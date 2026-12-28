@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 Misiones, Lanzadores y Motores (10)
+## 🚀 Misiones, Lanzadores y Motores (12)
 
 <table>
 <tr>
@@ -143,6 +143,32 @@ Del taller a la órbita: reconstrucción 3D de la integración del cohete R-7, e
 Simulador 3D educativo del motor cohete Raptor en sus tres versiones: anatomía, corte en marcha, comparación a escala, banco de pruebas con vista térmica y 24 misiones.
 
 [▶ **Probar en vivo**](https://cdcespon.github.io/sims/Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [📄 **HTML en GitHub**](Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [🎬 **Ver en YouTube**](https://youtu.be/GWkhM8EJB_w)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Kaiken 1A · Lanzador Argentino
+<a href="https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html">
+  <img src="assets/thumbs/kaiken_1a.jpg" alt="Kaiken 1A Simulador 3D" width="100%" />
+</a>
+
+Simulación conceptual 3D del cohete reutilizable argentino Kaiken 1A (Crux Aerospace): 12 motores RK-1 de LOX/etanol, banco de pruebas, inspección, configurador y retorno de primera etapa.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Kaiken_1A/Kaiken_1A.html) · [📄 **HTML en GitHub**](Kaiken_1A/Kaiken_1A.html) · 🎬 *Video en YouTube próximamente*
+
+</td>
+<td width="50%" valign="top">
+
+### PERIGEO · Simulador de Programa Espacial
+<a href="https://cdcespon.github.io/sims/Perigeo/Perigeo.html">
+  <img src="assets/thumbs/perigeo.jpg" alt="PERIGEO Simulador 3D" width="100%" />
+</a>
+
+Simulador 3D completo de programa espacial: Academia con teoría y vuelo a la Luna y Marte, Taller de naves pieza por pieza, Planificador interplanetario y modo carrera.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Perigeo/Perigeo.html) · [📄 **HTML en GitHub**](Perigeo/Perigeo.html) · 🎬 *Video en YouTube próximamente*
 
 </td>
 </tr>
