@@ -64,7 +64,7 @@ Interactive simulator of Argentina's first geostationary communications satellit
 
 Orbital launch with stage separation, autonomous Falcon 9 booster landing, and Crew Dragon orbital mission.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [📄 **HTML on GitHub**](Falcon9_Dragon/Falcon9_Dragon_Sim.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [📄 **HTML on GitHub**](Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [🎬 **Watch on YouTube**](https://youtu.be/loVmSZifI9Y)
 
 </td>
 </tr>

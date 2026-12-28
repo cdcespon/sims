@@ -64,7 +64,7 @@ Simulador interactivo del primer satélite geoestacionario argentino de telecomu
 
 Lanzamiento orbital con separación de etapa, aterrizaje autónomo del propulsor Falcon 9 y misión de la cápsula Crew Dragon.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [📄 **HTML en GitHub**](Falcon9_Dragon/Falcon9_Dragon_Sim.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [📄 **HTML en GitHub**](Falcon9_Dragon/Falcon9_Dragon_Sim.html) · [🎬 **Ver en YouTube**](https://youtu.be/loVmSZifI9Y)
 
 </td>
 </tr>
