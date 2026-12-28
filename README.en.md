@@ -130,7 +130,7 @@ Space Shuttle Discovery launch and orbital deployment of the Hubble Space Telesc
 
 From the assembly hall to orbit: 3D reconstruction of R-7 integration, Baikonur launch, and the historic 92 days of the first artificial satellite.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html) · [📄 **HTML on GitHub**](Sputnik_1/Sputnik_1_Simulador.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html) · [📄 **HTML on GitHub**](Sputnik_1/Sputnik_1_Simulador.html) · [🎬 **Watch on YouTube**](https://youtu.be/XMCuvNATRzk)
 
 </td>
 <td width="50%" valign="top">

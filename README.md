@@ -130,7 +130,7 @@ Lanzamiento del transbordador espacial Discovery y despliegue orbital del Telesc
 
 Del taller a la órbita: reconstrucción 3D de la integración del cohete R-7, el lanzamiento en Baikonur y los 92 días históricos del primer satélite artificial.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html) · [📄 **HTML en GitHub**](Sputnik_1/Sputnik_1_Simulador.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Sputnik_1/Sputnik_1_Simulador.html) · [📄 **HTML en GitHub**](Sputnik_1/Sputnik_1_Simulador.html) · [🎬 **Ver en YouTube**](https://youtu.be/XMCuvNATRzk)
 
 </td>
 <td width="50%" valign="top">
