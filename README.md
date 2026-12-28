@@ -38,7 +38,7 @@
 
 El vuelo histórico del Saturn V hacia la Luna: despegue, inyección translunar, alunizaje del módulo Eagle y regreso a la Tierra.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Apolo_11/Apolo_11_Sim.html) · [📄 **HTML en GitHub**](Apolo_11/Apolo_11_Sim.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Apolo_11/Apolo_11_Sim.html) · [📄 **HTML en GitHub**](Apolo_11/Apolo_11_Sim.html) · [🎬 **Ver en YouTube**](https://youtu.be/Zo-PLSYJ0Dc)
 
 </td>
 </tr>

@@ -38,7 +38,7 @@
 
 Relive the historic Saturn V flight to the Moon: launch, translunar injection, Eagle lunar landing, and Earth return.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Apolo_11/Apolo_11_Sim.html) · [📄 **HTML on GitHub**](Apolo_11/Apolo_11_Sim.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Apolo_11/Apolo_11_Sim.html) · [📄 **HTML on GitHub**](Apolo_11/Apolo_11_Sim.html) · [🎬 **Watch on YouTube**](https://youtu.be/Zo-PLSYJ0Dc)
 
 </td>
 </tr>
