@@ -281,6 +281,159 @@ Simulador histórico 3D de la decisiva batalla aeronaval del Pacífico del 3 al 
 
 ---
 
+## 🎮 Juegos (11)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Carrera Cero
+<a href="https://cdcespon.github.io/sims/Carrera_Cero/Carrera_Cero.html">
+  <img src="assets/thumbs/carrera_cero.jpg" alt="Carrera Cero" width="100%" />
+</a>
+
+Juego de carreras futuristas en 3D: Copa Kelvin en cinco mundos y contrarreloj contra tu fantasma.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Carrera_Cero/Carrera_Cero.html) · [📄 **HTML en GitHub**](Carrera_Cero/Carrera_Cero.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Cielo del Plata
+<a href="https://cdcespon.github.io/sims/Cielo_Del_Plata/Cielo_Del_Plata.html">
+  <img src="assets/thumbs/cielo_del_plata.jpg" alt="Cielo del Plata" width="100%" />
+</a>
+
+Juego y simulador de vuelo 3D sobre el Río de la Plata con instrumental completo, flaps, tren y combustible.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Cielo_Del_Plata/Cielo_Del_Plata.html) · [📄 **HTML en GitHub**](Cielo_Del_Plata/Cielo_Del_Plata.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Cinéfilos · Trivia Familiar
+<a href="https://cdcespon.github.io/sims/Cinefilos_Trivia/Cinefilos_Trivia.html">
+  <img src="assets/thumbs/cinefilos_trivia.jpg" alt="Cinéfilos Trivia Familiar" width="100%" />
+</a>
+
+Gran trivia de cine multijugador local para toda la familia en un solo archivo HTML.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Cinefilos_Trivia/Cinefilos_Trivia.html) · [📄 **HTML en GitHub**](Cinefilos_Trivia/Cinefilos_Trivia.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Criptas y Dragones
+<a href="https://cdcespon.github.io/sims/Criptas_y_Dragones/Criptas_y_Dragones.html">
+  <img src="assets/thumbs/criptas_y_dragones.jpg" alt="Criptas y Dragones" width="100%" />
+</a>
+
+Aventura 3D de exploración de mazmorras y fantasía oscura directo en el navegador.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Criptas_y_Dragones/Criptas_y_Dragones.html) · [📄 **HTML en GitHub**](Criptas_y_Dragones/Criptas_y_Dragones.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Mar de Acero
+<a href="https://cdcespon.github.io/sims/Mar_de_Acero/Mar_de_Acero.html">
+  <img src="assets/thumbs/mar_de_acero.jpg" alt="Mar de Acero" width="100%" />
+</a>
+
+Combate y operaciones navales 3D con campaña, órdenes tácticas y flota en acción.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Mar_de_Acero/Mar_de_Acero.html) · [📄 **HTML en GitHub**](Mar_de_Acero/Mar_de_Acero.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Tenis 3D
+<a href="https://cdcespon.github.io/sims/Tenis_3D/Tenis_3D_v7.html">
+  <img src="assets/thumbs/tenis_3d.jpg" alt="Tenis 3D" width="100%" />
+</a>
+
+Juego de tenis en 3D con modos single, dobles, partido rápido y demo en vivo.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Tenis_3D/Tenis_3D_v7.html) · [📄 **HTML en GitHub**](Tenis_3D/Tenis_3D_v7.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Apex Thunder
+<a href="https://cdcespon.github.io/sims/Apex_Thunder/Apex-Thunder.html">
+  <img src="assets/thumbs/apex_thunder.jpg" alt="Apex Thunder" width="100%" />
+</a>
+
+Carreras arcade de stock-cars 100 % procedural en WebGL2 (ES/EN).
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Apex_Thunder/Apex-Thunder.html) · [📄 **HTML en GitHub**](Apex_Thunder/Apex-Thunder.html)
+
+</td>
+<td width="50%" valign="top">
+
+### CruciGaMa
+<a href="https://cdcespon.github.io/sims/CruciGaMa/CruciGaMa.html">
+  <img src="assets/thumbs/crucigama.jpg" alt="CruciGaMa" width="100%" />
+</a>
+
+Crucigramas interactivos con ocho modalidades de juego y estadísticas.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/CruciGaMa/CruciGaMa.html) · [📄 **HTML en GitHub**](CruciGaMa/CruciGaMa.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LulaCraft
+<a href="https://cdcespon.github.io/sims/LulaCraft2/LulaCraft2.html">
+  <img src="assets/thumbs/lulacraft2.jpg" alt="LulaCraft" width="100%" />
+</a>
+
+Sandbox 3D de bloques y mundo abierto: cielo abierto, tierra y mate.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/LulaCraft2/LulaCraft2.html) · [📄 **HTML en GitHub**](LulaCraft2/LulaCraft2.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Umbral 3D · Escape Room
+<a href="https://cdcespon.github.io/sims/Umbral_3D/Umbral-3D.html">
+  <img src="assets/thumbs/umbral_3d.jpg" alt="Umbral 3D Escape Room" width="100%" />
+</a>
+
+Escape room 3D de acertijos en la torre del alquimista (Medioevo 1348).
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/Umbral_3D/Umbral-3D.html) · [📄 **HTML en GitHub**](Umbral_3D/Umbral-3D.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Vi-Shooter
+<a href="https://cdcespon.github.io/sims/VI_Shooter_2/vi-shooter_2.html">
+  <img src="assets/thumbs/vi_shooter_2.jpg" alt="Vi-Shooter" width="100%" />
+</a>
+
+Shooter 3D de acción en cinco escenarios tomados por las máquinas.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/VI_Shooter_2/vi-shooter_2.html) · [📄 **HTML en GitHub**](VI_Shooter_2/vi-shooter_2.html)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
+
+---
+
 ## ⚙️ Cómo funcionan
 
 - **Un solo archivo HTML autocontenido:** cada simulador incluye su motor 3D (Three.js + WebGL), shaders, físicas, telemetría y audio procedural en un único archivo `.html`.

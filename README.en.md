@@ -281,6 +281,159 @@ Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior 
 
 ---
 
+## 🎮 Games (11)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Carrera Cero
+<a href="https://cdcespon.github.io/sims/Carrera_Cero/Carrera_Cero.html">
+  <img src="assets/thumbs/carrera_cero.jpg" alt="Carrera Cero" width="100%" />
+</a>
+
+Futuristic 3D racing game: Kelvin Cup across five worlds and time-trial mode against your ghost.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Carrera_Cero/Carrera_Cero.html) · [📄 **HTML on GitHub**](Carrera_Cero/Carrera_Cero.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Cielo del Plata
+<a href="https://cdcespon.github.io/sims/Cielo_Del_Plata/Cielo_Del_Plata.html">
+  <img src="assets/thumbs/cielo_del_plata.jpg" alt="Cielo del Plata" width="100%" />
+</a>
+
+3D flight game over the Río de la Plata featuring full flight instruments, flaps, landing gear, and fuel management.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Cielo_Del_Plata/Cielo_Del_Plata.html) · [📄 **HTML on GitHub**](Cielo_Del_Plata/Cielo_Del_Plata.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Cinéfilos · Family Movie Trivia
+<a href="https://cdcespon.github.io/sims/Cinefilos_Trivia/Cinefilos_Trivia.html">
+  <img src="assets/thumbs/cinefilos_trivia.jpg" alt="Cinéfilos Family Movie Trivia" width="100%" />
+</a>
+
+Family and friends movie trivia game with local multiplayer in a single HTML file.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Cinefilos_Trivia/Cinefilos_Trivia.html) · [📄 **HTML on GitHub**](Cinefilos_Trivia/Cinefilos_Trivia.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Crypts & Dragons
+<a href="https://cdcespon.github.io/sims/Criptas_y_Dragones/Criptas_y_Dragones.html">
+  <img src="assets/thumbs/criptas_y_dragones.jpg" alt="Crypts & Dragons" width="100%" />
+</a>
+
+3D dungeon-crawling fantasy adventure running directly in your browser.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Criptas_y_Dragones/Criptas_y_Dragones.html) · [📄 **HTML on GitHub**](Criptas_y_Dragones/Criptas_y_Dragones.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Sea of Steel
+<a href="https://cdcespon.github.io/sims/Mar_de_Acero/Mar_de_Acero.html">
+  <img src="assets/thumbs/mar_de_acero.jpg" alt="Sea of Steel" width="100%" />
+</a>
+
+3D naval combat and fleet operations game with campaign missions and tactical orders.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Mar_de_Acero/Mar_de_Acero.html) · [📄 **HTML on GitHub**](Mar_de_Acero/Mar_de_Acero.html)
+
+</td>
+<td width="50%" valign="top">
+
+### 3D Tennis
+<a href="https://cdcespon.github.io/sims/Tenis_3D/Tenis_3D_v7.html">
+  <img src="assets/thumbs/tenis_3d.jpg" alt="3D Tennis" width="100%" />
+</a>
+
+3D tennis game featuring singles, doubles, quick match, and live demo.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Tenis_3D/Tenis_3D_v7.html) · [📄 **HTML on GitHub**](Tenis_3D/Tenis_3D_v7.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Apex Thunder
+<a href="https://cdcespon.github.io/sims/Apex_Thunder/Apex-Thunder.html">
+  <img src="assets/thumbs/apex_thunder.jpg" alt="Apex Thunder" width="100%" />
+</a>
+
+100% procedural WebGL2 arcade stock-car racing game (ES/EN).
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Apex_Thunder/Apex-Thunder.html) · [📄 **HTML on GitHub**](Apex_Thunder/Apex-Thunder.html)
+
+</td>
+<td width="50%" valign="top">
+
+### CruciGaMa
+<a href="https://cdcespon.github.io/sims/CruciGaMa/CruciGaMa.html">
+  <img src="assets/thumbs/crucigama.jpg" alt="CruciGaMa" width="100%" />
+</a>
+
+Interactive crossword puzzle game featuring eight play modes and statistics tracking.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/CruciGaMa/CruciGaMa.html) · [📄 **HTML on GitHub**](CruciGaMa/CruciGaMa.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LulaCraft
+<a href="https://cdcespon.github.io/sims/LulaCraft2/LulaCraft2.html">
+  <img src="assets/thumbs/lulacraft2.jpg" alt="LulaCraft" width="100%" />
+</a>
+
+Open-world 3D voxel sandbox and exploration game running directly in your browser.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/LulaCraft2/LulaCraft2.html) · [📄 **HTML on GitHub**](LulaCraft2/LulaCraft2.html)
+
+</td>
+<td width="50%" valign="top">
+
+### Umbral 3D · Escape Room
+<a href="https://cdcespon.github.io/sims/Umbral_3D/Umbral-3D.html">
+  <img src="assets/thumbs/umbral_3d.jpg" alt="Umbral 3D Escape Room" width="100%" />
+</a>
+
+3D mystery and puzzle escape room set in the alchemist's tower (Middle Ages 1348).
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/Umbral_3D/Umbral-3D.html) · [📄 **HTML on GitHub**](Umbral_3D/Umbral-3D.html)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Vi-Shooter
+<a href="https://cdcespon.github.io/sims/VI_Shooter_2/vi-shooter_2.html">
+  <img src="assets/thumbs/vi_shooter_2.jpg" alt="Vi-Shooter" width="100%" />
+</a>
+
+3D action shooter across five machine-occupied locations.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/VI_Shooter_2/vi-shooter_2.html) · [📄 **HTML on GitHub**](VI_Shooter_2/vi-shooter_2.html)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
+
+---
+
 ## ⚙️ How It Works
 
 - **Single self-contained HTML file:** every simulator bundles its 3D engine (Three.js + WebGL), volumetric shaders, mission physics, telemetry, and procedural audio inside one `.html` file.
