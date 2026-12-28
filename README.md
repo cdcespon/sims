@@ -90,7 +90,7 @@ Lanzamiento orbital con separación de etapa, aterrizaje autónomo del propulsor
 
 Simulador 3D del lanzador pesado reutilizable New Glenn con motores BE-4, separación de etapa y descenso del propulsor.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/New_Glenn/New_Glenn_Sim.html) · [📄 **HTML en GitHub**](New_Glenn/New_Glenn_Sim.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/New_Glenn/New_Glenn_Sim.html) · [📄 **HTML en GitHub**](New_Glenn/New_Glenn_Sim.html) · [🎬 **Ver en YouTube**](https://youtu.be/b9P8JzqHDog)
 
 </td>
 </tr>

@@ -90,7 +90,7 @@ Orbital launch with stage separation, autonomous Falcon 9 booster landing, and C
 
 3D simulator of the reusable New Glenn heavy-lift rocket with BE-4 engines, staging, and booster descent.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/New_Glenn/New_Glenn_Sim.html) · [📄 **HTML on GitHub**](New_Glenn/New_Glenn_Sim.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/New_Glenn/New_Glenn_Sim.html) · [📄 **HTML on GitHub**](New_Glenn/New_Glenn_Sim.html) · [🎬 **Watch on YouTube**](https://youtu.be/b9P8JzqHDog)
 
 </td>
 </tr>
