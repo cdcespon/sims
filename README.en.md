@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 Missions & Launch Vehicles (9)
+## 🚀 Missions, Launch Vehicles & Engines (10)
 
 <table>
 <tr>
@@ -134,6 +134,16 @@ From the assembly hall to orbit: 3D reconstruction of R-7 integration, Baikonur 
 
 </td>
 <td width="50%" valign="top">
+
+### Raptor Engine Lab (1, 2 & 3)
+<a href="https://cdcespon.github.io/sims/Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html">
+  <img src="assets/thumbs/raptor_lab.jpg" alt="Raptor Engine Lab 3D Simulator" width="100%" />
+</a>
+
+Educational 3D simulator of the Raptor rocket engine across all three generations: anatomy, live cutaway, side-by-side scale comparison, test stand with thermal view, and 24 missions.
+
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [📄 **HTML on GitHub**](Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [🎬 **Watch on YouTube**](https://youtu.be/GWkhM8EJB_w)
+
 </td>
 </tr>
 </table>

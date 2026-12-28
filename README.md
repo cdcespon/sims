@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 Misiones y Lanzadores (9)
+## 🚀 Misiones, Lanzadores y Motores (10)
 
 <table>
 <tr>
@@ -134,6 +134,16 @@ Del taller a la órbita: reconstrucción 3D de la integración del cohete R-7, e
 
 </td>
 <td width="50%" valign="top">
+
+### Laboratorio del Motor Raptor (1, 2 y 3)
+<a href="https://cdcespon.github.io/sims/Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html">
+  <img src="assets/thumbs/raptor_lab.jpg" alt="Laboratorio del Motor Raptor 3D" width="100%" />
+</a>
+
+Simulador 3D educativo del motor cohete Raptor en sus tres versiones: anatomía, corte en marcha, comparación a escala, banco de pruebas con vista térmica y 24 misiones.
+
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [📄 **HTML en GitHub**](Laboratorio_Motor_Raptor/Laboratorio_Motor_Raptor.html) · [🎬 **Ver en YouTube**](https://youtu.be/GWkhM8EJB_w)
+
 </td>
 </tr>
 </table>
