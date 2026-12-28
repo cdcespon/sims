@@ -175,7 +175,7 @@ Recorrido virtual 3D por el exterior y los módulos interiores de la Estación E
 
 Explora en primera persona los módulos Tianhe, Wentian y Mengtian y el exterior de la estación espacial china en órbita.
 
-[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML en GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · 🎬 *Video en YouTube próximamente*
+[▶ **Probar en vivo**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML en GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · [🎬 **Ver en YouTube**](https://youtu.be/NWGofUIMZec)
 
 </td>
 </tr>

@@ -175,7 +175,7 @@ Interactive 3D virtual tour of the exterior and interior modules of the Internat
 
 Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior of the Chinese space station in orbit.
 
-[▶ **Launch Live**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML on GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · 🎬 *YouTube video coming soon*
+[▶ **Launch Live**](https://cdcespon.github.io/sims/Tiangong_Recorrido/Tiangong_Recorrido.html) · [📄 **HTML on GitHub**](Tiangong_Recorrido/Tiangong_Recorrido.html) · [🎬 **Watch on YouTube**](https://youtu.be/NWGofUIMZec)
 
 </td>
 </tr>
