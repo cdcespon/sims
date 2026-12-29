@@ -281,7 +281,7 @@ Explore Tianhe, Wentian, and Mengtian modules in first person plus the exterior 
 
 ---
 
-## 🎮 Games (11)
+## 🎮 Games (12)
 
 <table>
 <tr>
@@ -428,6 +428,16 @@ Open-world 3D voxel sandbox and exploration game running directly in your browse
 
 </td>
 <td width="50%" valign="top">
+
+### APEX · Punta Almadraba
+<a href="https://cdcespon.github.io/sims/APEX/APEX.html">
+  <img src="assets/thumbs/apex.jpg" alt="APEX Punta Almadraba" width="100%" />
+</a>
+
+3D motorsport racing at Punta Almadraba (5.36 km, 15 corners): twelve cars, six teams, race, time-trial, and live demo.
+
+[▶ **Play Live**](https://cdcespon.github.io/sims/APEX/APEX.html) · [📄 **HTML on GitHub**](APEX/APEX.html)
+
 </td>
 </tr>
 </table>

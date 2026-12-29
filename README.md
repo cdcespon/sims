@@ -281,7 +281,7 @@ Simulador histórico 3D de la decisiva batalla aeronaval del Pacífico del 3 al 
 
 ---
 
-## 🎮 Juegos (11)
+## 🎮 Juegos (12)
 
 <table>
 <tr>
@@ -428,6 +428,16 @@ Shooter 3D de acción en cinco escenarios tomados por las máquinas.
 
 </td>
 <td width="50%" valign="top">
+
+### APEX · Punta Almadraba
+<a href="https://cdcespon.github.io/sims/APEX/APEX.html">
+  <img src="assets/thumbs/apex.jpg" alt="APEX Punta Almadraba" width="100%" />
+</a>
+
+Automovilismo 3D en el circuito Punta Almadraba (5,36 km y 15 curvas): doce autos, seis equipos, carrera, contrarreloj y demo.
+
+[▶ **Jugar en vivo**](https://cdcespon.github.io/sims/APEX/APEX.html) · [📄 **HTML en GitHub**](APEX/APEX.html)
+
 </td>
 </tr>
 </table>
